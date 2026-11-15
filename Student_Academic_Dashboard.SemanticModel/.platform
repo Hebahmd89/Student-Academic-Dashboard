@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Student_Academic_Dashboard"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "9eddb87a-5a2f-4114-a962-14530dace14b"
+  }
+}
