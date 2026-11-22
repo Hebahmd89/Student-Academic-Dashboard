@@ -7,7 +7,34 @@
         "x": 0,
         "y": 0
       },
-      "nodes": [],
+      "nodes": [
+        {
+          "location": {
+            "x": 0,
+            "y": 0
+          },
+          "nodeIndex": "students",
+          "nodeLineageTag": "c030225c-970c-4055-a3ed-ad35759e4b0a",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 469,
+            "y": 0
+          },
+          "nodeIndex": "student_predictions",
+          "nodeLineageTag": "fdb05c6c-479a-4a20-85b9-e5330e28cad6",
+          "size": {
+            "height": 176,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
       "name": "All tables",
       "zoomValue": 100,
       "pinKeyFieldsToTop": false,

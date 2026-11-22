@@ -1,0 +1,6 @@
+relationship AutoDetected_da1a8d40-2bea-48c0-ba07-773bb1cbbf7b
+	crossFilteringBehavior: bothDirections
+	fromCardinality: one
+	fromColumn: student_predictions.'Student ID'
+	toColumn: students.'Student ID'
+

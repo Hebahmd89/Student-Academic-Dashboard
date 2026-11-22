@@ -1,0 +1,8 @@
+/// Folder containing dashboard CSV files
+expression DataFolderPath = "D:\OneDrive - Saudi Electronic University\Desktop\Master\Sem 03\Data Visulization\مشروع\Student-Academic-Dashboard\data" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 54e05141-2498-449a-ad44-c921426dd862
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Text
+

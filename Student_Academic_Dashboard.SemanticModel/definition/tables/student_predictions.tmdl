@@ -1,0 +1,68 @@
+table student_predictions
+	lineageTag: fdb05c6c-479a-4a20-85b9-e5330e28cad6
+
+	column 'Student ID'
+		dataType: int64
+		formatString: 0
+		lineageTag: 23a6a650-1430-443c-9553-2c6d2f2e6971
+		summarizeBy: none
+		sourceColumn: Student ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Actual Outcome'
+		dataType: string
+		lineageTag: 4e680b9d-d02b-480c-9e3e-a150d432f818
+		summarizeBy: none
+		sourceColumn: Actual Outcome
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Predicted Outcome'
+		dataType: string
+		lineageTag: e0e33c7e-2232-4892-b8f7-098cc3fb5cd1
+		summarizeBy: none
+		sourceColumn: Predicted Outcome
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Prediction Result'
+		dataType: string
+		lineageTag: e6c8531e-4e4c-40d5-aecb-5851963e56e3
+		summarizeBy: none
+		sourceColumn: Prediction Result
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Outcome Match' = ```
+			
+			IF(
+			    student_predictions[Actual Outcome] =
+			        RELATED(students[Target]),
+			    "Match",
+			    "Mismatch"
+			)
+			
+			```
+		lineageTag: 1039088d-c146-444a-9705-37aa10f3c7cb
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	partition student_predictions = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(
+				    File.Contents(DataFolderPath & "\student_predictions.csv"),
+				    [Delimiter=",", Columns=4, Encoding=1252, QuoteStyle=QuoteStyle.None]
+				),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"Student ID", Int64.Type}, {"Actual Outcome", type text}, {"Predicted Outcome", type text}, {"Prediction Result", type text}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,466 @@
+table students
+	lineageTag: c030225c-970c-4055-a3ed-ad35759e4b0a
+
+	column 'Marital status'
+		dataType: int64
+		formatString: 0
+		lineageTag: fc684d58-7a3a-455e-ab6b-e692ecd6dc27
+		summarizeBy: sum
+		sourceColumn: Marital status
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Application mode'
+		dataType: int64
+		formatString: 0
+		lineageTag: e5543cd5-5eaa-4d22-b1cb-3605cae96e1c
+		summarizeBy: sum
+		sourceColumn: Application mode
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Application order'
+		dataType: int64
+		formatString: 0
+		lineageTag: 47a04d56-7b73-40fc-b8f1-a589dd4f060b
+		summarizeBy: sum
+		sourceColumn: Application order
+
+		annotation SummarizationSetBy = Automatic
+
+	column Course
+		dataType: int64
+		formatString: 0
+		lineageTag: b33dc264-4b48-4f5f-9ca6-743dfc43afcf
+		summarizeBy: sum
+		sourceColumn: Course
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Daytime/evening attendance'
+		dataType: int64
+		formatString: 0
+		lineageTag: 4f501160-fe7a-4cbe-8d9c-2988c7c5c160
+		summarizeBy: sum
+		sourceColumn: Daytime/evening attendance
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Previous qualification'
+		dataType: int64
+		formatString: 0
+		lineageTag: f25e95d3-80a2-4c2c-8433-7d134715f574
+		summarizeBy: sum
+		sourceColumn: Previous qualification
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Previous qualification (grade)'
+		dataType: double
+		lineageTag: 73416c93-a757-4a55-b578-6547eccd40ae
+		summarizeBy: sum
+		sourceColumn: Previous qualification (grade)
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Nacionality
+		dataType: int64
+		formatString: 0
+		lineageTag: 63eb5cf4-74d9-41b0-bc36-4e79e06fa8f8
+		summarizeBy: sum
+		sourceColumn: Nacionality
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Mother''s qualification'
+		dataType: int64
+		formatString: 0
+		lineageTag: bb83893e-d387-45b9-a9d9-6ffa61c0acce
+		summarizeBy: sum
+		sourceColumn: Mother's qualification
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Father''s qualification'
+		dataType: int64
+		formatString: 0
+		lineageTag: 2cc85346-eeca-47f3-adbf-d793dcc92f63
+		summarizeBy: sum
+		sourceColumn: Father's qualification
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Mother''s occupation'
+		dataType: int64
+		formatString: 0
+		lineageTag: c0648819-218f-4e14-b9eb-65efe119acef
+		summarizeBy: sum
+		sourceColumn: Mother's occupation
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Father''s occupation'
+		dataType: int64
+		formatString: 0
+		lineageTag: 69c1a0e3-43e7-460f-abd4-6b5dea31913f
+		summarizeBy: sum
+		sourceColumn: Father's occupation
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Admission grade'
+		dataType: double
+		lineageTag: 14cf0d8a-356a-4116-b662-273a451736ac
+		summarizeBy: sum
+		sourceColumn: Admission grade
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Displaced
+		dataType: int64
+		formatString: 0
+		lineageTag: d4efe12b-d0a7-40db-baae-d8d1d2f5f6b1
+		summarizeBy: sum
+		sourceColumn: Displaced
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Educational special needs'
+		dataType: int64
+		formatString: 0
+		lineageTag: ac8ba76e-3f48-4bff-9914-24b91543badc
+		summarizeBy: sum
+		sourceColumn: Educational special needs
+
+		annotation SummarizationSetBy = Automatic
+
+	column Debtor
+		dataType: int64
+		formatString: 0
+		lineageTag: 4c27bd3f-cebe-48f9-a9a9-0039ccfbed02
+		summarizeBy: sum
+		sourceColumn: Debtor
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Tuition fees up to date'
+		dataType: int64
+		formatString: 0
+		lineageTag: 03788fe5-0476-41ef-854a-8da5a707d7bc
+		summarizeBy: sum
+		sourceColumn: Tuition fees up to date
+
+		annotation SummarizationSetBy = Automatic
+
+	column Gender
+		dataType: int64
+		formatString: 0
+		lineageTag: 5277e831-439d-4e2e-8d39-f6d547bbb491
+		summarizeBy: sum
+		sourceColumn: Gender
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Scholarship holder'
+		dataType: int64
+		formatString: 0
+		lineageTag: 5f1abf95-5cd2-4b80-9f94-119f43500fd3
+		summarizeBy: sum
+		sourceColumn: Scholarship holder
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Age at enrollment'
+		dataType: int64
+		formatString: 0
+		lineageTag: 34e83be3-1e87-4ea1-950a-9e93eb844c68
+		summarizeBy: sum
+		sourceColumn: Age at enrollment
+
+		annotation SummarizationSetBy = Automatic
+
+	column International
+		dataType: int64
+		formatString: 0
+		lineageTag: 8ae86739-9597-4a4c-8e9d-8d3863f4c51c
+		summarizeBy: sum
+		sourceColumn: International
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Curricular units 1st sem (credited)'
+		dataType: int64
+		formatString: 0
+		lineageTag: 913ffdc0-f3e9-4c5b-9a28-ddb253dec18a
+		summarizeBy: sum
+		sourceColumn: Curricular units 1st sem (credited)
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Curricular units 1st sem (enrolled)'
+		dataType: int64
+		formatString: 0
+		lineageTag: 4267dfdc-cc88-4e05-8967-e84e3c3adc6d
+		summarizeBy: sum
+		sourceColumn: Curricular units 1st sem (enrolled)
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Curricular units 1st sem (evaluations)'
+		dataType: int64
+		formatString: 0
+		lineageTag: fb513799-b2d4-4090-9be3-6f072f98de43
+		summarizeBy: sum
+		sourceColumn: Curricular units 1st sem (evaluations)
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Curricular units 1st sem (approved)'
+		dataType: int64
+		formatString: 0
+		lineageTag: 783e7ed8-5bce-45a4-8517-17e36a77100a
+		summarizeBy: sum
+		sourceColumn: Curricular units 1st sem (approved)
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Curricular units 1st sem (grade)'
+		dataType: double
+		lineageTag: 0d131e85-1d26-4eb2-99d8-441433e5c373
+		summarizeBy: sum
+		sourceColumn: Curricular units 1st sem (grade)
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Curricular units 1st sem (without evaluations)'
+		dataType: int64
+		formatString: 0
+		lineageTag: 178e9497-1f86-4adc-b78f-6fab974fb54f
+		summarizeBy: sum
+		sourceColumn: Curricular units 1st sem (without evaluations)
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Curricular units 2nd sem (credited)'
+		dataType: int64
+		formatString: 0
+		lineageTag: 57093522-c0d6-47c5-b3a3-65d2a01b3f7c
+		summarizeBy: sum
+		sourceColumn: Curricular units 2nd sem (credited)
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Curricular units 2nd sem (enrolled)'
+		dataType: int64
+		formatString: 0
+		lineageTag: aa187c34-5f01-4b35-a604-034591dfddef
+		summarizeBy: sum
+		sourceColumn: Curricular units 2nd sem (enrolled)
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Curricular units 2nd sem (evaluations)'
+		dataType: int64
+		formatString: 0
+		lineageTag: a5647037-f73e-45fe-9f35-1e301f5da30d
+		summarizeBy: sum
+		sourceColumn: Curricular units 2nd sem (evaluations)
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Curricular units 2nd sem (approved)'
+		dataType: int64
+		formatString: 0
+		lineageTag: aca04aab-f7d5-48e1-91ca-1ed5bb0f0fb2
+		summarizeBy: sum
+		sourceColumn: Curricular units 2nd sem (approved)
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Curricular units 2nd sem (grade)'
+		dataType: double
+		lineageTag: 03756368-d1b4-47cd-abe2-8a34c6a317d0
+		summarizeBy: sum
+		sourceColumn: Curricular units 2nd sem (grade)
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Curricular units 2nd sem (without evaluations)'
+		dataType: int64
+		formatString: 0
+		lineageTag: 021f682a-b72f-41c0-9359-a2b0e187b1c2
+		summarizeBy: sum
+		sourceColumn: Curricular units 2nd sem (without evaluations)
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Unemployment rate'
+		dataType: double
+		lineageTag: 7e141179-271c-44de-b05a-0c8f10566f2c
+		summarizeBy: sum
+		sourceColumn: Unemployment rate
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Inflation rate'
+		dataType: double
+		lineageTag: 3267e724-69e7-465c-898e-fc07cffe2e1f
+		summarizeBy: sum
+		sourceColumn: Inflation rate
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column GDP
+		dataType: double
+		lineageTag: 6dc7b5af-4b3c-481e-8481-8700f472d7a6
+		summarizeBy: sum
+		sourceColumn: GDP
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Target
+		dataType: string
+		lineageTag: 60efac0a-53af-4271-9943-78854523cd0e
+		summarizeBy: none
+		sourceColumn: Target
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Academic Program'
+		dataType: string
+		lineageTag: c004214a-d375-43bc-91cb-1a07f58470ac
+		summarizeBy: none
+		sourceColumn: Academic Program
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Gender Label'
+		dataType: string
+		lineageTag: 7f705696-c093-4d0e-8a33-5face6fd534e
+		summarizeBy: none
+		sourceColumn: Gender Label
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Age Group'
+		dataType: string
+		lineageTag: d35fe791-2ab8-44b0-bde0-f9affaa3c5b1
+		summarizeBy: none
+		sourceColumn: Age Group
+
+		annotation SummarizationSetBy = Automatic
+
+	column '1st Semester Approval Rate'
+		dataType: double
+		lineageTag: d750cde8-3453-4675-b128-3b4c359a6a95
+		summarizeBy: sum
+		sourceColumn: 1st Semester Approval Rate
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column '2nd Semester Approval Rate'
+		dataType: double
+		lineageTag: 6b5246e8-7662-4fe0-995d-ef3e90bf5fb1
+		summarizeBy: sum
+		sourceColumn: 2nd Semester Approval Rate
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Tuition Status'
+		dataType: string
+		lineageTag: 7ba64242-c796-41c4-9523-b39b5d99ee4c
+		summarizeBy: none
+		sourceColumn: Tuition Status
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Student ID'
+		dataType: int64
+		formatString: 0
+		lineageTag: e3ee1489-f548-4587-a77d-451734899b37
+		summarizeBy: none
+		sourceColumn: Student ID
+
+		annotation SummarizationSetBy = Automatic
+
+	partition students = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(
+				    File.Contents(DataFolderPath & "\students.csv"),
+				    [Delimiter=";", Columns=37, Encoding=65001, QuoteStyle=QuoteStyle.None]
+				),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"Marital status", Int64.Type}, {"Application mode", Int64.Type}, {"Application order", Int64.Type}, {"Course", Int64.Type}, {"Daytime/evening attendance#(tab)", Int64.Type}, {"Previous qualification", Int64.Type}, {"Previous qualification (grade)", type number}, {"Nacionality", Int64.Type}, {"Mother's qualification", Int64.Type}, {"Father's qualification", Int64.Type}, {"Mother's occupation", Int64.Type}, {"Father's occupation", Int64.Type}, {"Admission grade", type number}, {"Displaced", Int64.Type}, {"Educational special needs", Int64.Type}, {"Debtor", Int64.Type}, {"Tuition fees up to date", Int64.Type}, {"Gender", Int64.Type}, {"Scholarship holder", Int64.Type}, {"Age at enrollment", Int64.Type}, {"International", Int64.Type}, {"Curricular units 1st sem (credited)", Int64.Type}, {"Curricular units 1st sem (enrolled)", Int64.Type}, {"Curricular units 1st sem (evaluations)", Int64.Type}, {"Curricular units 1st sem (approved)", Int64.Type}, {"Curricular units 1st sem (grade)", type number}, {"Curricular units 1st sem (without evaluations)", Int64.Type}, {"Curricular units 2nd sem (credited)", Int64.Type}, {"Curricular units 2nd sem (enrolled)", Int64.Type}, {"Curricular units 2nd sem (evaluations)", Int64.Type}, {"Curricular units 2nd sem (approved)", Int64.Type}, {"Curricular units 2nd sem (grade)", type number}, {"Curricular units 2nd sem (without evaluations)", Int64.Type}, {"Unemployment rate", type number}, {"Inflation rate", type number}, {"GDP", type number}, {"Target", type text}}),
+				    #"Added Custom" = Table.AddColumn(#"Changed Type", "Academic Program", each let
+				    programs = [
+				        #"33" = "Biofuel Production Technologies",
+				        #"171" = "Animation and Multimedia Design",
+				        #"8014" = "Social Service (evening attendance)",
+				        #"9003" = "Agronomy",
+				        #"9070" = "Communication Design",
+				        #"9085" = "Veterinary Nursing",
+				        #"9119" = "Informatics Engineering",
+				        #"9130" = "Equinculture",
+				        #"9147" = "Management",
+				        #"9238" = "Social Service",
+				        #"9254" = "Tourism",
+				        #"9500" = "Nursing",
+				        #"9556" = "Oral Hygiene",
+				        #"9670" = "Advertising and Marketing Management",
+				        #"9773" = "Journalism and Communication",
+				        #"9853" = "Basic Education",
+				        #"9991" = "Management (evening attendance)"
+				    ]
+				in
+				    Record.FieldOrDefault(programs, Text.From([Course]), "Unknown Program")),
+				    #"Changed Type1" = Table.TransformColumnTypes(#"Added Custom",{{"Academic Program", type text}}),
+				    #"Added Custom1" = Table.AddColumn(#"Changed Type1", "Gender Label", each if [Gender] = 0 then "Female"
+				else if [Gender] = 1 then "Male"
+				else "Unknown"),
+				    #"Changed Type2" = Table.TransformColumnTypes(#"Added Custom1",{{"Gender Label", type text}}),
+				    #"Added Custom2" = Table.AddColumn(#"Changed Type2", "Age Group", each if [#"Age at enrollment"] <= 20 then "20 or below"
+				else if [#"Age at enrollment"] <= 24 then "21–24"
+				else if [#"Age at enrollment"] <= 29 then "25–29"
+				else "30 or above"),
+				    #"Changed Type3" = Table.TransformColumnTypes(#"Added Custom2",{{"Age Group", type text}}),
+				    #"Added Custom3" = Table.AddColumn(#"Changed Type3", "1st Semester Approval Rate", each if [#"Curricular units 1st sem (enrolled)"] = 0 then null
+				else [#"Curricular units 1st sem (approved)"] /
+				     [#"Curricular units 1st sem (enrolled)"]),
+				    #"Changed Type4" = Table.TransformColumnTypes(#"Added Custom3",{{"1st Semester Approval Rate", type number}}),
+				    #"Added Custom4" = Table.AddColumn(#"Changed Type4", "2nd Semester Approval Rate", each if [#"Curricular units 2nd sem (enrolled)"] = 0 then null
+				else [#"Curricular units 2nd sem (approved)"] /
+				     [#"Curricular units 2nd sem (enrolled)"]),
+				    #"Changed Type5" = Table.TransformColumnTypes(#"Added Custom4",{{"2nd Semester Approval Rate", type number}}),
+				    #"Added Custom5" = Table.AddColumn(#"Changed Type5", "Tuition Status", each if [#"Tuition fees up to date"] = 1 then "Up to date"
+				else if [#"Tuition fees up to date"] = 0 then "Not up to date"
+				else "Unknown"),
+				    #"Changed Type6" = Table.TransformColumnTypes(#"Added Custom5",{{"Tuition Status", type text}}),
+				    #"Added Index" = Table.AddIndexColumn(#"Changed Type6", "Index", 1, 1, Int64.Type),
+				    #"Renamed Columns" = Table.RenameColumns(#"Added Index",{{"Index", "Student ID"}})
+				in
+				    #"Renamed Columns"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+
