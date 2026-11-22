@@ -1,6 +1,94 @@
 table student_predictions
 	lineageTag: fdb05c6c-479a-4a20-85b9-e5330e28cad6
 
+	measure 'Total Students Display' = FORMAT([Total Students], "#,##0")
+		lineageTag: 65398ecd-7350-4678-a56b-2548aa71bbb8
+
+	measure 'Total Students Display1' =
+			
+			FORMAT(DISTINCTCOUNT(students[Student ID]), "#,##0")
+		lineageTag: 301750d7-14a5-456a-8a46-8702e7ddaa3b
+
+	measure 'Graduate Students Display' =
+			
+			FORMAT(
+			    CALCULATE(
+			        COUNTROWS(students),
+			        students[Target] = "Graduate"
+			    ),
+			    "#,##0"
+			)
+		lineageTag: e831a17f-1344-47ec-8db5-a39e5bcb44df
+
+	measure 'Graduate Students' =
+			
+			CALCULATE(
+			    COUNTROWS(students),
+			    students[Target] = "Graduate"
+			)
+		formatString: 0
+		lineageTag: 3da86880-e82d-4a5c-b6ab-d963fafb8dac
+
+	measure 'Dropout Students Display' =
+			
+			FORMAT(
+			    CALCULATE(
+			        COUNTROWS(students),
+			        students[Target] = "Dropout"
+			    ),
+			    "#,##0"
+			)
+		lineageTag: 038be555-0229-400f-93df-a33d067cc67c
+
+	measure 'Enrolled Students Display' =
+			
+			FORMAT(
+			    CALCULATE(
+			        COUNTROWS(students),
+			        students[Target] = "Enrolled"
+			    ),
+			    "#,##0"
+			)
+		lineageTag: 4d211215-5815-41e2-a30b-bd553dc59cf2
+
+	measure 'Graduate Rate' =
+			
+			DIVIDE(
+			    CALCULATE(COUNTROWS(students), students[Target] = "Graduate"),
+			    COUNTROWS(students)
+			)
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: 3a6fc773-2f0a-4e8a-9790-b3de4a03311f
+
+	measure 'Dropout Rate' =
+			
+			DIVIDE(
+			    CALCULATE(COUNTROWS(students), students[Target] = "Dropout"),
+			    COUNTROWS(students)
+			)
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: 1d2928f1-950c-4271-b90c-73abb810071b
+
+	measure 'Enrolled Rate' =
+			
+			DIVIDE(
+			    CALCULATE(COUNTROWS(students), students[Target] = "Enrolled"),
+			    COUNTROWS(students)
+			)
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: e0b1ba1a-dac6-4ce0-9aed-63043f5ac37c
+
+	measure Measure
+		lineageTag: b57ce910-d4f4-41bb-8cac-8052cff72919
+
+		annotation 43dbc3e8-3a1c-4b6f-9923-b49ff7d6691c = True
+
+	measure 'Total Students Count' =
+			
+			DISTINCTCOUNT(students[Student ID])
+		formatString: 0
+		lineageTag: 39caae29-8871-41b7-912f-04a0bffd7daa
+
 	column 'Student ID'
 		dataType: int64
 		formatString: 0
