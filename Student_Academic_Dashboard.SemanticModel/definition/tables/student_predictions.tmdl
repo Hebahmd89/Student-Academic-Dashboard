@@ -1,6 +1,30 @@
 table student_predictions
 	lineageTag: fdb05c6c-479a-4a20-85b9-e5330e28cad6
 
+	measure 'Dropout Recall' =
+			
+			VAR CorrectlyIdentified =
+			    CALCULATE(
+			        COUNTROWS(student_predictions),
+			        student_predictions[Actual Outcome] = "Dropout",
+			        student_predictions[Predicted Outcome] = "Dropout"
+			    )
+			VAR ActualDropouts =
+			    CALCULATE(
+			        COUNTROWS(student_predictions),
+			        student_predictions[Actual Outcome] = "Dropout"
+			    )
+			RETURN
+			    DIVIDE(CorrectlyIdentified, ActualDropouts)
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: c40b1d88-6c1b-4656-a6bf-602f0fd08299
+
+	measure 'Missed Dropout Rate' =
+			
+			1 - [Dropout Recall]
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: 1ed2ee82-4977-4e8e-82aa-afd4bdb854eb
+
 	column 'Student ID'
 		dataType: int64
 		formatString: 0
