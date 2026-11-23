@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
   "name": "3c91c93721b57c90e97b",
   "position": {
-    "x": 96,
-    "y": 304,
-    "z": 8,
-    "height": 272,
-    "width": 400,
-    "tabOrder": 8
+    "x": 272,
+    "y": 240,
+    "z": 6000,
+    "height": 320,
+    "width": 576,
+    "tabOrder": 4000
   },
   "visual": {
     "visualType": "donutChart",
@@ -299,7 +299,7 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "14D"
+                  "Value": "17D"
                 }
               }
             },

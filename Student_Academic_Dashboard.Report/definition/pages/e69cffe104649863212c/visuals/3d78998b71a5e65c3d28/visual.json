@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
   "name": "3d78998b71a5e65c3d28",
   "position": {
-    "x": 544,
-    "y": 592.00000000000011,
-    "z": 11,
+    "x": 863.99999999999989,
+    "y": 592,
+    "z": 9000,
     "height": 256,
-    "width": 432,
-    "tabOrder": 11
+    "width": 1040,
+    "tabOrder": 7000
   },
   "visual": {
     "visualType": "hundredPercentStackedBarChart",
@@ -73,19 +73,18 @@
         "sort": [
           {
             "field": {
-              "Measure": {
+              "Column": {
                 "Expression": {
                   "SourceRef": {
-                    "Entity": "student_predictions"
+                    "Entity": "students"
                   }
                 },
-                "Property": "Total Students Count"
+                "Property": "Age Group"
               }
             },
-            "direction": "Descending"
+            "direction": "Ascending"
           }
-        ],
-        "isDefaultSort": true
+        ]
       }
     },
     "objects": {
@@ -294,7 +293,7 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "14D"
+                  "Value": "17D"
                 }
               }
             },

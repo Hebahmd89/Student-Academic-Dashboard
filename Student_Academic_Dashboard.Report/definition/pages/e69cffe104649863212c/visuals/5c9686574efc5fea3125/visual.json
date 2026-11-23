@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
   "name": "5c9686574efc5fea3125",
   "position": {
-    "x": 96,
-    "y": 592.00000000000011,
-    "z": 10,
-    "height": 256,
-    "width": 432,
-    "tabOrder": 10
+    "x": 863.99999999999989,
+    "y": 856.00000000000011,
+    "z": 8000,
+    "height": 224,
+    "width": 1040,
+    "tabOrder": 6000
   },
   "visual": {
     "visualType": "hundredPercentStackedBarChart",
@@ -294,7 +294,7 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "14D"
+                  "Value": "17D"
                 }
               }
             },

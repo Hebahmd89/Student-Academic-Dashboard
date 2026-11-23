@@ -89,6 +89,22 @@ table student_predictions
 		formatString: 0
 		lineageTag: 39caae29-8871-41b7-912f-04a0bffd7daa
 
+	measure 'Average Approved Courses' = ```
+			
+			AVERAGE(students[Curricular units 1st sem (approved)])
+			
+			```
+		formatString: 0.0
+		lineageTag: 2e010915-2acb-40fb-ae99-902affa0e518
+
+	measure 'Average First Semester Grade' = ```
+			
+			AVERAGE(students[Curricular units 1st sem (grade)])
+			
+			```
+		formatString: 0.0
+		lineageTag: ac5a7212-c706-4c45-851e-47d4c190bd5c
+
 	column 'Student ID'
 		dataType: int64
 		formatString: 0

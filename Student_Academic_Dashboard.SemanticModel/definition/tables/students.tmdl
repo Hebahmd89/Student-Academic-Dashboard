@@ -361,6 +361,9 @@ table students
 		lineageTag: d35fe791-2ab8-44b0-bde0-f9affaa3c5b1
 		summarizeBy: none
 		sourceColumn: Age Group
+		sortByColumn: 'Age Group Sort'
+
+		changedProperty = SortByColumn
 
 		annotation SummarizationSetBy = Automatic
 
@@ -398,6 +401,23 @@ table students
 		lineageTag: e3ee1489-f548-4587-a77d-451734899b37
 		summarizeBy: none
 		sourceColumn: Student ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Age Group Sort' = ```
+			
+			SWITCH(
+			    TRUE(),
+			    students[Age at enrollment] <= 20, 1,
+			    students[Age at enrollment] <= 24, 2,
+			    students[Age at enrollment] <= 29, 3,
+			    4
+			)
+			
+			```
+		formatString: 0
+		lineageTag: 0713d737-b826-4b43-8cfc-1bc22f632fd0
+		summarizeBy: sum
 
 		annotation SummarizationSetBy = Automatic
 
