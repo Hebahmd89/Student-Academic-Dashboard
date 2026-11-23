@@ -1,0 +1,32 @@
+table Model_Feature_Importance
+	lineageTag: 76ff84c2-f2cc-477b-abf5-c4694e1a39af
+
+	column Predictor
+		dataType: string
+		lineageTag: 09f66b05-4f99-4e0c-99ce-3365970a7305
+		summarizeBy: none
+		sourceColumn: Predictor
+
+		annotation SummarizationSetBy = Automatic
+
+	column Importance
+		dataType: double
+		lineageTag: b4cad7a5-1409-4c4a-9b8e-6ddcab013c5b
+		summarizeBy: sum
+		sourceColumn: Importance
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition Model_Feature_Importance = m
+		mode: import
+		source =
+				let
+				    Source = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText("i45WCinNLMnMz1NIS00tVigtUCjJV0hJLElV0lEy0DMwMTBWitWJVnIsKCjKL0vMUSgCSinoKgQbQeQNTSHyLqnpRampCkBF6UWJuVA5I0Pseg2h8oZmYHnXvKL8nJzUFIXSvMySYmTDDYGGxwIA", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [Predictor = _t, Importance = _t]),
+				    #"Changed Type" = Table.TransformColumnTypes(Source,{{"Predictor", type text}, {"Importance", type number}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+
