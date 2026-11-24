@@ -11,10 +11,11 @@ annotation __PBI_TimeIntelligenceEnabled = 1
 
 annotation PBI_ProTooling = ["DevMode"]
 
-annotation PBI_QueryOrder = ["students","student_predictions","DataFolderPath"]
+annotation PBI_QueryOrder = ["students","student_predictions","DataFolderPath","Model_Feature_Importance"]
 
 ref table students
 ref table student_predictions
+ref table Model_Feature_Importance
 
 ref cultureInfo en-US
 
