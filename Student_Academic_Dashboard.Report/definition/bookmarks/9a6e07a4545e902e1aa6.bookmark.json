@@ -3,8 +3,8 @@
   "displayName": "Reset Filters",
   "name": "9a6e07a4545e902e1aa6",
   "options": {
-    "targetVisualNames": [],
-    "preserveNewVisualVisibility": true
+    "targetVisualNames": []
+    
   },
   "explorationState": {
     "version": "1.3",
