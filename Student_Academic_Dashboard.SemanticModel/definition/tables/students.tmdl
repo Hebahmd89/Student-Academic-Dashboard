@@ -1,99 +1,6 @@
 table students
 	lineageTag: c030225c-970c-4055-a3ed-ad35759e4b0a
 
-	measure 'Zero Grade Rate S1' =
-			
-			VAR EligibleStudents =
-			    CALCULATE(
-			        COUNTROWS(students),
-			        students[Curricular units 1st sem (enrolled)] > 0
-			    )
-			VAR ZeroGradeStudents =
-			    CALCULATE(
-			        COUNTROWS(students),
-			        students[Curricular units 1st sem (enrolled)] > 0,
-			        students[Curricular units 1st sem (grade)] = 0
-			    )
-			RETURN
-			    DIVIDE(ZeroGradeStudents, EligibleStudents)
-		formatString: 0.00%;-0.00%;0.00%
-		lineageTag: a745890f-1f5c-4d35-9bed-5ebf571dca66
-
-	measure 'Zero Grade Rate S2' =
-			
-			VAR EligibleStudents =
-			    CALCULATE(
-			        COUNTROWS(students),
-			        students[Curricular units 2nd sem (enrolled)] > 0
-			    )
-			VAR ZeroGradeStudents =
-			    CALCULATE(
-			        COUNTROWS(students),
-			        students[Curricular units 2nd sem (enrolled)] > 0,
-			        students[Curricular units 2nd sem (grade)] = 0
-			    )
-			RETURN
-			    DIVIDE(ZeroGradeStudents, EligibleStudents)
-		formatString: 0.00%;-0.00%;0.00%
-		lineageTag: ae8d886d-56ff-4b99-a17e-1335e9bc885c
-
-	measure 'Dropout Rate by Tuition Status' =
-			
-			VAR DropoutStudents =
-			    CALCULATE(
-			        COUNTROWS(students),
-			        students[Target] = "Dropout"
-			    )
-			VAR TotalStudents =
-			    CALCULATE(
-			        COUNTROWS(students),
-			        REMOVEFILTERS(students[Target])
-			    )
-			RETURN
-			    DIVIDE(DropoutStudents, TotalStudents)
-		formatString: 0.00%;-0.00%;0.00%
-		lineageTag: acf346d7-d3c9-40dc-9abc-fe073f304a43
-
-	measure 'Academic Decline Rate' =
-			
-			VAR EligibleStudents =
-			    FILTER(
-			        students,
-			        students[Curricular units 1st sem (enrolled)] > 0
-			            && students[Curricular units 2nd sem (enrolled)] > 0
-			    )
-			VAR DecliningStudents =
-			    FILTER(
-			        EligibleStudents,
-			        students[Curricular units 2nd sem (approved)]
-			            < students[Curricular units 1st sem (approved)]
-			    )
-			RETURN
-			    DIVIDE(
-			        COUNTROWS(DecliningStudents),
-			        COUNTROWS(EligibleStudents)
-			    )
-		formatString: 0.00%;-0.00%;0.00%
-		lineageTag: a7812d68-f77a-4a0a-b60b-e86c557d0d46
-
-	measure 'Dropout Rate - None Approved S2' =
-			
-			CALCULATE(
-			    [Dropout Rate by Tuition Status],
-			    students[S2 Approval Level] = "None approved"
-			)
-		formatString: 0.00%;-0.00%;0.00%
-		lineageTag: 056f5e75-a5fa-4aff-a98e-fc488c1ac470
-
-	measure 'Dropout Rate - All Approved S2' =
-			
-			CALCULATE(
-			    [Dropout Rate by Tuition Status],
-			    students[S2 Approval Level] = "All approved"
-			)
-		formatString: 0.00%;-0.00%;0.00%
-		lineageTag: cb9b2459-a1a8-4a17-aeff-e544c88300da
-
 	column 'Marital status'
 		dataType: int64
 		formatString: 0
@@ -454,6 +361,9 @@ table students
 		lineageTag: d35fe791-2ab8-44b0-bde0-f9affaa3c5b1
 		summarizeBy: none
 		sourceColumn: Age Group
+		sortByColumn: 'Age Group Sort'
+
+		changedProperty = SortByColumn
 
 		annotation SummarizationSetBy = Automatic
 
@@ -494,40 +404,20 @@ table students
 
 		annotation SummarizationSetBy = Automatic
 
-	column 'S2 Approval Level' =
+	column 'Age Group Sort' = ```
 			
-			VAR Enrolled =
-			    students[Curricular units 2nd sem (enrolled)]
-			VAR Approved =
-			    students[Curricular units 2nd sem (approved)]
-			RETURN
-			    SWITCH(
-			        TRUE(),
-			        ISBLANK(Enrolled) || Enrolled = 0, "No enrolled courses",
-			        Approved = 0, "None approved",
-			        Approved >= Enrolled, "All approved",
-			        "Some approved"
-			    )
-		lineageTag: 198a9821-96eb-42af-85ef-69a3e2d5cf5d
-		summarizeBy: none
-
-		annotation SummarizationSetBy = Automatic
-
-	column 'S2 Enrollment Level' =
+			SWITCH(
+			    TRUE(),
+			    students[Age at enrollment] <= 20, 1,
+			    students[Age at enrollment] <= 24, 2,
+			    students[Age at enrollment] <= 29, 3,
+			    4
+			)
 			
-			VAR Courses =
-			    students[Curricular units 2nd sem (enrolled)]
-			RETURN
-			    SWITCH(
-			        TRUE(),
-			        ISBLANK(Courses), BLANK(),
-			        Courses = 0, "No enrollment",
-			        Courses <= 3, "Low enrollment (1-3)",
-			        Courses <= 7, "Typical enrollment (4-7)",
-			        "High enrollment (8+)"
-			    )
-		lineageTag: 4a015a46-4b9b-43a8-aa38-fb9e5b2e8e63
-		summarizeBy: none
+			```
+		formatString: 0
+		lineageTag: 0713d737-b826-4b43-8cfc-1bc22f632fd0
+		summarizeBy: sum
 
 		annotation SummarizationSetBy = Automatic
 
@@ -592,5 +482,5 @@ table students
 
 	annotation PBI_NavigationStepName = Navigation
 
-	annotation PBI_ResultType = Exception
+	annotation PBI_ResultType = Table
 

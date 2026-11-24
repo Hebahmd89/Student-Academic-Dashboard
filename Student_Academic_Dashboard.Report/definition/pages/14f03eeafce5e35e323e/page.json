@@ -3,25 +3,6 @@
   "name": "14f03eeafce5e35e323e",
   "displayName": "Dropout Patterns & Student Support",
   "displayOption": "FitToPage",
-  "height": 1850,
-  "width": 1920,
-  "objects": {
-    "background": [
-      {
-        "properties": {
-          "color": {
-            "solid": {
-              "color": {
-                "expr": {
-                  "Literal": {
-                    "Value": "'#F2F6FA'"
-                  }
-                }
-              }
-            }
-          }
-        }
-      }
-    ]
-  }
+  "height": 1080,
+  "width": 1920
 }

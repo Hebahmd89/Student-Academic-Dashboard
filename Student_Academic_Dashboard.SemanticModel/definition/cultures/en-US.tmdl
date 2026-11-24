@@ -1,2 +1,6868 @@
 cultureInfo en-US
 
+	linguisticMetadata =
+			{
+			  "Version": "4.1.0",
+			  "Language": "en-US",
+			  "Entities": {
+			    "student": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "students"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "student": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "scholar": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "pupil": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "schoolboy": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "schoolgirl": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "schoolchild": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "learner": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "undergraduate": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "apprentice": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ]
+			    },
+			    "student.marital_status": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "students",
+			          "ConceptualProperty": "Marital status"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "marital status": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "status": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "marital category": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "marital importance": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "marital prestige": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "marital prominence": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "category": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "importance": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "prestige": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "prominence": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "marital condition": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "marital class": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        }
+			      ]
+			    },
+			    "student.application_mode": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "students",
+			          "ConceptualProperty": "Application mode"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "application mode": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "mode": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "application manner": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "application method": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "application genre": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "manner": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "method": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "genre": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "application style": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "application mean": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "application approach": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "application type": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        }
+			      ]
+			    },
+			    "student.application_order": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "students",
+			          "ConceptualProperty": "Application order"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "application order": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "order": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "application instruction": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "application direction": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "application edict": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "instruction": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "direction": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "edict": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "application command": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "application directive": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "application demand": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "application mandate": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        }
+			      ]
+			    },
+			    "student.course": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "students",
+			          "ConceptualProperty": "Course"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "course": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "class": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "lesson": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        }
+			      ]
+			    },
+			    "student.daytime_evening_attendance": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "students",
+			          "ConceptualProperty": "Daytime/evening attendance"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "daytime/evening attendance": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "daytime": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "daytime evening attendance": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "evening attendance": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "attendance": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "daytime/evening presence": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.514
+			          }
+			        },
+			        {
+			          "daytime/evening appearance": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.514
+			          }
+			        },
+			        {
+			          "daytime evening presence": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "daytime evening appearance": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "evening presence": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "evening appearance": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "daytime/evening attending": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.499
+			          }
+			        },
+			        {
+			          "daytime evening attending": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "presence": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "appearance": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        }
+			      ]
+			    },
+			    "student.previous_qualification": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "students",
+			          "ConceptualProperty": "Previous qualification"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "previous qualification": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "qualification": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "previous requirement": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "previous criterion": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "previous stipulation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "previous proviso": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "previous rider": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "previous restriction": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "previous limitation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "previous modification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "requirement": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "criterion": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        }
+			      ]
+			    },
+			    "student.previous_qualification_grade": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "students",
+			          "ConceptualProperty": "Previous qualification (grade)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "previous qualification (grade)": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "previous qualification": {
+			            "State": "Generated",
+			            "Weight": 0.75
+			          }
+			        }
+			      ]
+			    },
+			    "student.nacionality": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "students",
+			          "ConceptualProperty": "Nacionality"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "nacionality": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "student.mothers_qualification": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "students",
+			          "ConceptualProperty": "Mother's qualification"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "mother's qualification": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ma 's qualification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "mom 's qualification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "mommy 's qualification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "mamma 's qualification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "mama 's qualification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "mammy 's qualification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "momma 's qualification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "mam 's qualification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "mater 's qualification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "mammie 's qualification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        }
+			      ]
+			    },
+			    "student.fathers_qualification": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "students",
+			          "ConceptualProperty": "Father's qualification"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "father's qualification": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "dad 's qualification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "daddy 's qualification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "pater 's qualification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "pop 's qualification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "ancestor 's qualification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.482
+			          }
+			        },
+			        {
+			          "forefather 's qualification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.482
+			          }
+			        },
+			        {
+			          "forebear 's qualification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.482
+			          }
+			        },
+			        {
+			          "predecessor 's qualification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.482
+			          }
+			        },
+			        {
+			          "progenitor 's qualification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.482
+			          }
+			        },
+			        {
+			          "patriarch 's qualification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.482
+			          }
+			        }
+			      ]
+			    },
+			    "student.mothers_occupation": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "students",
+			          "ConceptualProperty": "Mother's occupation"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "mother's occupation": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ma 's occupation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "mom 's occupation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "mommy 's occupation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "mamma 's occupation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "mama 's occupation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "mammy 's occupation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "momma 's occupation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "mam 's occupation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "mater 's occupation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "mammie 's occupation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        }
+			      ]
+			    },
+			    "student.fathers_occupation": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "students",
+			          "ConceptualProperty": "Father's occupation"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "father's occupation": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "dad 's occupation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "daddy 's occupation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "pater 's occupation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "pop 's occupation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "ancestor 's occupation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.482
+			          }
+			        },
+			        {
+			          "forefather 's occupation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.482
+			          }
+			        },
+			        {
+			          "forebear 's occupation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.482
+			          }
+			        },
+			        {
+			          "predecessor 's occupation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.482
+			          }
+			        },
+			        {
+			          "progenitor 's occupation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.482
+			          }
+			        },
+			        {
+			          "patriarch 's occupation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.482
+			          }
+			        }
+			      ]
+			    },
+			    "student.admission_grade": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "students",
+			          "ConceptualProperty": "Admission grade"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "admission grade": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "grade": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "admission evaluation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "evaluation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "admission score": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "admission mark": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "admission rating": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "admission ranking": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "score": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "mark": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "rating": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "ranking": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ]
+			    },
+			    "student.displaced": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "students",
+			          "ConceptualProperty": "Displaced"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "displaced": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "expatriate": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "exiled": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "banished": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "evacuated": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "emigrant": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "colonial": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ]
+			    },
+			    "student.educational_special_need": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "students",
+			          "ConceptualProperty": "Educational special needs"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "educational special need": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "special need": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "educational special necessity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "educational special requirement": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "special necessity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "special requirement": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "educational special essential": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "educational special want": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "educational special prerequisite": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "educational special basic": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "educational special must": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "educational special requisite": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        }
+			      ]
+			    },
+			    "student.debtor": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "students",
+			          "ConceptualProperty": "Debtor"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "debtor": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "borrower": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "mortgagor": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "defaulter": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "pledger": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "dodger": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "insolvent": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "nonpayer": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "cheat": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ]
+			    },
+			    "student.tuition_fee_up_to_date": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "students",
+			          "ConceptualProperty": "Tuition fees up to date"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "tuition fee up to date": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "up": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "fee up": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "tuition fee up": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "tuition fee up to moment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.624
+			          }
+			        },
+			        {
+			          "tuition fee up to period": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.605
+			          }
+			        },
+			        {
+			          "tuition payment up to date": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.52
+			          }
+			        },
+			        {
+			          "tuition remuneration up to date": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.52
+			          }
+			        },
+			        {
+			          "tuition emolument up to date": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.52
+			          }
+			        },
+			        {
+			          "tuition salary up to date": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.52
+			          }
+			        },
+			        {
+			          "tuition stipend up to date": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.52
+			          }
+			        },
+			        {
+			          "tuition payment up": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "tuition remuneration up": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "tuition emolument up": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        }
+			      ]
+			    },
+			    "student.gender": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "students",
+			          "ConceptualProperty": "Gender"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "gender": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "sexuality": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "sex": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        }
+			      ]
+			    },
+			    "student.scholarship_holder": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "students",
+			          "ConceptualProperty": "Scholarship holder"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "scholarship holder": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "holder": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "scholarship container": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "scholarship receptacle": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "scholarship vessel": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "container": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "receptacle": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "vessel": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "scholarship pouch": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "scholarship box": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "scholarship frame": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "scholarship pocket": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        }
+			      ]
+			    },
+			    "student.age_at_enrollment": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "students",
+			          "ConceptualProperty": "Age at enrollment"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "age at enrollment": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "age": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "oldness at enrollment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "stage at enrollment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "phase at enrollment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "oldness": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "era at enrollment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.482
+			          }
+			        },
+			        {
+			          "epoch at enrollment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.482
+			          }
+			        },
+			        {
+			          "stage": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "phase": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "period at enrollment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.468
+			          }
+			        },
+			        {
+			          "era": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        }
+			      ]
+			    },
+			    "student.international": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "students",
+			          "ConceptualProperty": "International"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "international": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "universal": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "transnational": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "test": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.452
+			          }
+			        },
+			        {
+			          "game": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.452
+			          }
+			        }
+			      ]
+			    },
+			    "student.curricular_units_1st_sem_credited": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "students",
+			          "ConceptualProperty": "Curricular units 1st sem (credited)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "curricular units 1st sem (credited)": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "curricular unit 1st sem (credited)": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.78
+			          }
+			        },
+			        {
+			          "curricular units 1st sem": {
+			            "State": "Generated",
+			            "Weight": 0.75
+			          }
+			        }
+			      ]
+			    },
+			    "student.curricular_units_1st_sem_enrolled": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "students",
+			          "ConceptualProperty": "Curricular units 1st sem (enrolled)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "curricular units 1st sem (enrolled)": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "curricular unit 1st sem (enrolled)": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.78
+			          }
+			        },
+			        {
+			          "curricular units 1st sem": {
+			            "State": "Generated",
+			            "Weight": 0.75
+			          }
+			        }
+			      ]
+			    },
+			    "student.curricular_units_1st_sem_evaluations": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "students",
+			          "ConceptualProperty": "Curricular units 1st sem (evaluations)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "curricular units 1st sem (evaluations)": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "curricular unit 1st sem (evaluation)": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.78
+			          }
+			        },
+			        {
+			          "curricular units 1st sem": {
+			            "State": "Generated",
+			            "Weight": 0.75
+			          }
+			        }
+			      ]
+			    },
+			    "student.curricular_units_1st_sem_approved": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "students",
+			          "ConceptualProperty": "Curricular units 1st sem (approved)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "curricular units 1st sem (approved)": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "curricular unit 1st sem (approved)": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.78
+			          }
+			        },
+			        {
+			          "curricular units 1st sem": {
+			            "State": "Generated",
+			            "Weight": 0.75
+			          }
+			        }
+			      ]
+			    },
+			    "student.curricular_units_1st_sem_grade": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "students",
+			          "ConceptualProperty": "Curricular units 1st sem (grade)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "curricular units 1st sem (grade)": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "curricular unit 1st sem (grade)": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.78
+			          }
+			        },
+			        {
+			          "curricular units 1st sem": {
+			            "State": "Generated",
+			            "Weight": 0.75
+			          }
+			        }
+			      ]
+			    },
+			    "student.curricular_units_1st_sem_without_evaluations": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "students",
+			          "ConceptualProperty": "Curricular units 1st sem (without evaluations)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "curricular units 1st sem (without evaluations)": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "curricular unit 1st sem (without evaluation)": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.78
+			          }
+			        },
+			        {
+			          "curricular units 1st sem": {
+			            "State": "Generated",
+			            "Weight": 0.75
+			          }
+			        }
+			      ]
+			    },
+			    "student.curricular_units_2nd_sem_credited": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "students",
+			          "ConceptualProperty": "Curricular units 2nd sem (credited)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "curricular units 2nd sem (credited)": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "curricular unit 2nd sem (credited)": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.78
+			          }
+			        },
+			        {
+			          "curricular units 2nd sem": {
+			            "State": "Generated",
+			            "Weight": 0.75
+			          }
+			        }
+			      ]
+			    },
+			    "student.curricular_units_2nd_sem_enrolled": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "students",
+			          "ConceptualProperty": "Curricular units 2nd sem (enrolled)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "curricular units 2nd sem (enrolled)": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "curricular unit 2nd sem (enrolled)": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.78
+			          }
+			        },
+			        {
+			          "curricular units 2nd sem": {
+			            "State": "Generated",
+			            "Weight": 0.75
+			          }
+			        }
+			      ]
+			    },
+			    "student.curricular_units_2nd_sem_evaluations": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "students",
+			          "ConceptualProperty": "Curricular units 2nd sem (evaluations)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "curricular units 2nd sem (evaluations)": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "curricular unit 2nd sem (evaluation)": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.78
+			          }
+			        },
+			        {
+			          "curricular units 2nd sem": {
+			            "State": "Generated",
+			            "Weight": 0.75
+			          }
+			        }
+			      ]
+			    },
+			    "student.curricular_units_2nd_sem_approved": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "students",
+			          "ConceptualProperty": "Curricular units 2nd sem (approved)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "curricular units 2nd sem (approved)": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "curricular unit 2nd sem (approved)": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.78
+			          }
+			        },
+			        {
+			          "curricular units 2nd sem": {
+			            "State": "Generated",
+			            "Weight": 0.75
+			          }
+			        }
+			      ]
+			    },
+			    "student.curricular_units_2nd_sem_grade": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "students",
+			          "ConceptualProperty": "Curricular units 2nd sem (grade)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "curricular units 2nd sem (grade)": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "curricular unit 2nd sem (grade)": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.78
+			          }
+			        },
+			        {
+			          "curricular units 2nd sem": {
+			            "State": "Generated",
+			            "Weight": 0.75
+			          }
+			        }
+			      ]
+			    },
+			    "student.curricular_units_2nd_sem_without_evaluations": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "students",
+			          "ConceptualProperty": "Curricular units 2nd sem (without evaluations)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "curricular units 2nd sem (without evaluations)": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "curricular unit 2nd sem (without evaluation)": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.78
+			          }
+			        },
+			        {
+			          "curricular units 2nd sem": {
+			            "State": "Generated",
+			            "Weight": 0.75
+			          }
+			        }
+			      ]
+			    },
+			    "student.unemployment_rate": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "students",
+			          "ConceptualProperty": "Unemployment rate"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "unemployment rate": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "rate": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "unemployment degree": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "unemployment frequency": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "unemployment percentage": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "unemployment ratio": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "unemployment quotient": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "degree": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "frequency": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "ratio": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "quotient": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "unemployment amount": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        }
+			      ]
+			    },
+			    "student.inflation_rate": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "students",
+			          "ConceptualProperty": "Inflation rate"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "inflation rate": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "rate": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "inflation degree": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "inflation frequency": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "inflation percentage": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "inflation ratio": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "inflation quotient": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "degree": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "frequency": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "ratio": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "quotient": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "inflation amount": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        }
+			      ]
+			    },
+			    "student.gdp": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "students",
+			          "ConceptualProperty": "GDP"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "gdp": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "student.target": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "students",
+			          "ConceptualProperty": "Target"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "target": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "focus": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "goal": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "objective": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        }
+			      ]
+			    },
+			    "student.academic_program": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "students",
+			          "ConceptualProperty": "Academic Program"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "academic program": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "program": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "academic database": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "academic sequencer": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "academic driver": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "academic platform": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "academic suite": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "database": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "sequencer": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "driver": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "platform": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "suite": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        }
+			      ]
+			    },
+			    "student.gender_label": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "students",
+			          "ConceptualProperty": "Gender Label"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "gender label": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "label": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "gender sticker": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "sticker": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "gender tag": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "gender decal": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "tag": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "decal": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "sexuality label": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "gender name tag": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.589
+			          }
+			        },
+			        {
+			          "sex label": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "name tag": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.571
+			          }
+			        }
+			      ]
+			    },
+			    "student.age_group": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "students",
+			          "ConceptualProperty": "Age Group"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "age group": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "age category": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "age organization": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "age bracket": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "age class": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "age crew": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "age team": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        }
+			      ]
+			    },
+			    "student.entity_1st_semester_approval_rate": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "students",
+			          "ConceptualProperty": "1st Semester Approval Rate"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "1st semester approval rate": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "1st semester approval degree": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.514
+			          }
+			        },
+			        {
+			          "1st semester approval frequency": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.514
+			          }
+			        },
+			        {
+			          "1st semester approval percentage": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.514
+			          }
+			        },
+			        {
+			          "1st semester approval ratio": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.514
+			          }
+			        },
+			        {
+			          "1st semester approval quotient": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.514
+			          }
+			        },
+			        {
+			          "1st semester approval amount": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.499
+			          }
+			        },
+			        {
+			          "1st semester approval proportion": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.499
+			          }
+			        },
+			        {
+			          "1st semester approval speed": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.499
+			          }
+			        },
+			        {
+			          "1st semester approval level": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.499
+			          }
+			        },
+			        {
+			          "1st semester approval scale": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.499
+			          }
+			        }
+			      ]
+			    },
+			    "student.entity_2nd_semester_approval_rate": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "students",
+			          "ConceptualProperty": "2nd Semester Approval Rate"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "2nd semester approval rate": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "2nd semester approval degree": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.514
+			          }
+			        },
+			        {
+			          "2nd semester approval frequency": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.514
+			          }
+			        },
+			        {
+			          "2nd semester approval percentage": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.514
+			          }
+			        },
+			        {
+			          "2nd semester approval ratio": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.514
+			          }
+			        },
+			        {
+			          "2nd semester approval quotient": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.514
+			          }
+			        },
+			        {
+			          "2nd semester approval amount": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.499
+			          }
+			        },
+			        {
+			          "2nd semester approval proportion": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.499
+			          }
+			        },
+			        {
+			          "2nd semester approval speed": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.499
+			          }
+			        },
+			        {
+			          "2nd semester approval level": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.499
+			          }
+			        },
+			        {
+			          "2nd semester approval scale": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.499
+			          }
+			        }
+			      ]
+			    },
+			    "student.tuition_status": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "students",
+			          "ConceptualProperty": "Tuition Status"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "tuition status": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "status": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "tuition category": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "tuition importance": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "tuition prestige": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "tuition prominence": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "category": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "importance": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "prestige": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "prominence": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "tuition condition": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "tuition class": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        }
+			      ]
+			    },
+			    "student.student_ID": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "students",
+			          "ConceptualProperty": "Student ID"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "student ID": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ID": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "student identification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "student identity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "student identifier": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "student credential": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        }
+			      ],
+			      "NameType": "Identifier"
+			    },
+			    "student_prediction": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "student_predictions"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "student prediction": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "student_predictions": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "prediction": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "student calculation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "student prophecy": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "student expectation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "student likelihood": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "student extrapolation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "student prognostication": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "student projection": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "calculation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "prophecy": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "expectation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        }
+			      ]
+			    },
+			    "student_prediction.student_ID": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "student_predictions",
+			          "ConceptualProperty": "Student ID"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "student ID": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "student identification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "student identity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "student identifier": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "student credential": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        }
+			      ]
+			    },
+			    "student_prediction.actual_outcome": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "student_predictions",
+			          "ConceptualProperty": "Actual Outcome"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "actual outcome": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "outcome": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "real outcome": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "existent outcome": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "tangible outcome": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "actual consequence": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "actual product": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "actual conclusion": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "actual upshot": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "actual aftermath": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "actual sequel": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "actual aftereffect": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        }
+			      ]
+			    },
+			    "student_prediction.predicted_outcome": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "student_predictions",
+			          "ConceptualProperty": "Predicted Outcome"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "predicted outcome": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "outcome": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "predicted consequence": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "predicted product": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "predicted conclusion": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "predicted upshot": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "predicted aftermath": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "predicted sequel": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "predicted aftereffect": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "consequence": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "product": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "conclusion": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        }
+			      ]
+			    },
+			    "student_prediction.prediction_result": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "student_predictions",
+			          "ConceptualProperty": "Prediction Result"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "prediction result": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "result": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "prediction consequence": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "prediction outcome": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "prediction upshot": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "prediction product": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "consequence": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "upshot": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "product": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "prediction effect": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "prediction end": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "effect": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ]
+			    },
+			    "student_prediction.outcome_match": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "student_predictions",
+			          "ConceptualProperty": "Outcome Match"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "outcome match": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "match": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "outcome competition": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "outcome bout": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "competition": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "bout": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "outcome game": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "outcome contest": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "outcome tie": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "game": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "contest": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "tie": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ]
+			    },
+			    "student_prediction.total_students_display": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "student_predictions",
+			          "ConceptualProperty": "Total Students Display"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "total students display": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "students display": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "aggregate student display": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "overall student display": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "total student exhibition": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "total student presentation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "total student demonstration": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "total student spectacle": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "total student ceremony": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "total student pageant": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "student exhibition": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "student presentation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        }
+			      ]
+			    },
+			    "student_prediction.total_students_Display1": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "student_predictions",
+			          "ConceptualProperty": "Total Students Display1"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "total students Display1": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "aggregate student display1": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "overall student display1": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "Total Students": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "student_prediction.graduate_students_display": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "student_predictions",
+			          "ConceptualProperty": "Graduate Students Display"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "graduate students display": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "students display": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "graduate student exhibition": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "graduate student presentation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "graduate student demonstration": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "graduate student spectacle": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "graduate student ceremony": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "graduate student pageant": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "student exhibition": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "student presentation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "student demonstration": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "student spectacle": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "Graduate": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "student_prediction.graduate_students": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "student_predictions",
+			          "ConceptualProperty": "Graduate Students"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "graduate students": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "students": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "graduate scholar": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "graduate pupil": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "graduate schoolboy": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "graduate schoolgirl": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "graduate schoolchild": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "graduate learner": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "scholar": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "pupil": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "schoolboy": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "schoolgirl": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        }
+			      ]
+			    },
+			    "student_prediction.dropout_students_display": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "student_predictions",
+			          "ConceptualProperty": "Dropout Students Display"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "dropout students display": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "students display": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "dropout student exhibition": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "dropout student presentation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "dropout student demonstration": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "dropout student spectacle": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "dropout student ceremony": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "dropout student pageant": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "student exhibition": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "student presentation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "student demonstration": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "student spectacle": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "Dropout": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "student_prediction.enrolled_students_display": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "student_predictions",
+			          "ConceptualProperty": "Enrolled Students Display"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "enrolled students display": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "students display": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "enrolled student exhibition": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "enrolled student presentation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "enrolled student demonstration": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "enrolled student spectacle": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "enrolled student ceremony": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "enrolled student pageant": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "student exhibition": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "student presentation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "student demonstration": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "student spectacle": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "Enrolled": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    }
+			  },
+			  "Relationships": {
+			    "student_has_student_prediction_graduate_students": {
+			      "Binding": {
+			        "ConceptualEntity": "students"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "student": {
+			          "Target": {
+			            "Entity": "student"
+			          }
+			        },
+			        "student_prediction.graduate_students": {
+			          "Target": {
+			            "Entity": "student_prediction.graduate_students"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "student"
+			            },
+			            "Object": {
+			              "Role": "student_prediction.graduate_students"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "students_have_graduate_students"
+			        }
+			      ]
+			    },
+			    "student_has_student_prediction_graduate_students_display": {
+			      "Binding": {
+			        "ConceptualEntity": "students"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "student": {
+			          "Target": {
+			            "Entity": "student"
+			          }
+			        },
+			        "student_prediction.graduate_students_display": {
+			          "Target": {
+			            "Entity": "student_prediction.graduate_students_display"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "student"
+			            },
+			            "Object": {
+			              "Role": "student_prediction.graduate_students_display"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "students_have_graduate_students_display"
+			        }
+			      ]
+			    },
+			    "student_has_student_prediction_total_students_Display1": {
+			      "Binding": {
+			        "ConceptualEntity": "students"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "student": {
+			          "Target": {
+			            "Entity": "student"
+			          }
+			        },
+			        "student_prediction.total_students_Display1": {
+			          "Target": {
+			            "Entity": "student_prediction.total_students_Display1"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "student"
+			            },
+			            "Object": {
+			              "Role": "student_prediction.total_students_Display1"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "students_have_total_students_Display1"
+			        }
+			      ]
+			    },
+			    "student_prediction_has_total_students_display": {
+			      "Binding": {
+			        "ConceptualEntity": "student_predictions"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "student_prediction": {
+			          "Target": {
+			            "Entity": "student_prediction"
+			          }
+			        },
+			        "student_prediction.total_students_display": {
+			          "Target": {
+			            "Entity": "student_prediction.total_students_display"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "student_prediction"
+			            },
+			            "Object": {
+			              "Role": "student_prediction.total_students_display"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "student_predictions_have_total_students_display"
+			        }
+			      ]
+			    },
+			    "student_prediction_has_outcome_match": {
+			      "Binding": {
+			        "ConceptualEntity": "student_predictions"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "student_prediction": {
+			          "Target": {
+			            "Entity": "student_prediction"
+			          }
+			        },
+			        "student_prediction.outcome_match": {
+			          "Target": {
+			            "Entity": "student_prediction.outcome_match"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "student_prediction"
+			            },
+			            "Object": {
+			              "Role": "student_prediction.outcome_match"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "student_predictions_have_outcome_matches"
+			        }
+			      ]
+			    },
+			    "student_prediction_has_prediction_result": {
+			      "Binding": {
+			        "ConceptualEntity": "student_predictions"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "student_prediction": {
+			          "Target": {
+			            "Entity": "student_prediction"
+			          }
+			        },
+			        "student_prediction.prediction_result": {
+			          "Target": {
+			            "Entity": "student_prediction.prediction_result"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "student_prediction"
+			            },
+			            "Object": {
+			              "Role": "student_prediction.prediction_result"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "student_predictions_have_prediction_results"
+			        },
+			        {
+			          "DynamicAdjective": {
+			            "Subject": {
+			              "Role": "student_prediction"
+			            },
+			            "Adjective": {
+			              "Role": "student_prediction.prediction_result"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "prediction_results_describe_student_predictions"
+			        }
+			      ]
+			    },
+			    "student_prediction_has_predicted_outcome": {
+			      "Binding": {
+			        "ConceptualEntity": "student_predictions"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "student_prediction": {
+			          "Target": {
+			            "Entity": "student_prediction"
+			          }
+			        },
+			        "student_prediction.predicted_outcome": {
+			          "Target": {
+			            "Entity": "student_prediction.predicted_outcome"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "student_prediction"
+			            },
+			            "Object": {
+			              "Role": "student_prediction.predicted_outcome"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "student_predictions_have_predicted_outcomes"
+			        }
+			      ]
+			    },
+			    "student_prediction_has_actual_outcome": {
+			      "Binding": {
+			        "ConceptualEntity": "student_predictions"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "student_prediction": {
+			          "Target": {
+			            "Entity": "student_prediction"
+			          }
+			        },
+			        "student_prediction.actual_outcome": {
+			          "Target": {
+			            "Entity": "student_prediction.actual_outcome"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "student_prediction"
+			            },
+			            "Object": {
+			              "Role": "student_prediction.actual_outcome"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "student_predictions_have_actual_outcomes"
+			        }
+			      ]
+			    },
+			    "student_prediction_has_student_ID": {
+			      "Binding": {
+			        "ConceptualEntity": "student_predictions"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "student_prediction": {
+			          "Target": {
+			            "Entity": "student_prediction"
+			          }
+			        },
+			        "student_prediction.student_ID": {
+			          "Target": {
+			            "Entity": "student_prediction.student_ID"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "student_prediction"
+			            },
+			            "Object": {
+			              "Role": "student_prediction.student_ID"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "student_predictions_have_student_ID"
+			        }
+			      ]
+			    },
+			    "student_has_student_ID": {
+			      "Binding": {
+			        "ConceptualEntity": "students"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "student": {
+			          "Target": {
+			            "Entity": "student"
+			          }
+			        },
+			        "student.student_ID": {
+			          "Target": {
+			            "Entity": "student.student_ID"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "student"
+			            },
+			            "Object": {
+			              "Role": "student.student_ID"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "students_have_student_ID"
+			        },
+			        {
+			          "Name": {
+			            "Subject": {
+			              "Role": "student"
+			            },
+			            "Name": {
+			              "Role": "student.student_ID"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "student_ID_are_names_IDs_of_students"
+			        }
+			      ]
+			    },
+			    "student_has_tuition_status": {
+			      "Binding": {
+			        "ConceptualEntity": "students"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "student": {
+			          "Target": {
+			            "Entity": "student"
+			          }
+			        },
+			        "student.tuition_status": {
+			          "Target": {
+			            "Entity": "student.tuition_status"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "student"
+			            },
+			            "Object": {
+			              "Role": "student.tuition_status"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "students_have_tuition_statuses"
+			        }
+			      ]
+			    },
+			    "student_has_entity_2nd_semester_approval_rate": {
+			      "Binding": {
+			        "ConceptualEntity": "students"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "student": {
+			          "Target": {
+			            "Entity": "student"
+			          }
+			        },
+			        "student.entity_2nd_semester_approval_rate": {
+			          "Target": {
+			            "Entity": "student.entity_2nd_semester_approval_rate"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "student"
+			            },
+			            "Object": {
+			              "Role": "student.entity_2nd_semester_approval_rate"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "students_have_2nd_semester_approval_rates"
+			        }
+			      ]
+			    },
+			    "student_has_entity_1st_semester_approval_rate": {
+			      "Binding": {
+			        "ConceptualEntity": "students"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "student": {
+			          "Target": {
+			            "Entity": "student"
+			          }
+			        },
+			        "student.entity_1st_semester_approval_rate": {
+			          "Target": {
+			            "Entity": "student.entity_1st_semester_approval_rate"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "student"
+			            },
+			            "Object": {
+			              "Role": "student.entity_1st_semester_approval_rate"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "students_have_1st_semester_approval_rates"
+			        }
+			      ]
+			    },
+			    "student_has_age_group": {
+			      "Binding": {
+			        "ConceptualEntity": "students"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "student": {
+			          "Target": {
+			            "Entity": "student"
+			          }
+			        },
+			        "student.age_group": {
+			          "Target": {
+			            "Entity": "student.age_group"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "student"
+			            },
+			            "Object": {
+			              "Role": "student.age_group"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "students_have_age_groups"
+			        }
+			      ]
+			    },
+			    "student_has_gender_label": {
+			      "Binding": {
+			        "ConceptualEntity": "students"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "student": {
+			          "Target": {
+			            "Entity": "student"
+			          }
+			        },
+			        "student.gender_label": {
+			          "Target": {
+			            "Entity": "student.gender_label"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "student"
+			            },
+			            "Object": {
+			              "Role": "student.gender_label"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "students_have_gender_labels"
+			        }
+			      ]
+			    },
+			    "student_has_academic_program": {
+			      "Binding": {
+			        "ConceptualEntity": "students"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "student": {
+			          "Target": {
+			            "Entity": "student"
+			          }
+			        },
+			        "student.academic_program": {
+			          "Target": {
+			            "Entity": "student.academic_program"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "student"
+			            },
+			            "Object": {
+			              "Role": "student.academic_program"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "students_have_academic_programs"
+			        }
+			      ]
+			    },
+			    "student_has_target": {
+			      "Binding": {
+			        "ConceptualEntity": "students"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "student": {
+			          "Target": {
+			            "Entity": "student"
+			          }
+			        },
+			        "student.target": {
+			          "Target": {
+			            "Entity": "student.target"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "student"
+			            },
+			            "Object": {
+			              "Role": "student.target"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "students_have_targets"
+			        }
+			      ]
+			    },
+			    "student_has_gdp": {
+			      "Binding": {
+			        "ConceptualEntity": "students"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "student": {
+			          "Target": {
+			            "Entity": "student"
+			          }
+			        },
+			        "student.gdp": {
+			          "Target": {
+			            "Entity": "student.gdp"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "student"
+			            },
+			            "Object": {
+			              "Role": "student.gdp"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "students_have_gdp"
+			        }
+			      ]
+			    },
+			    "student_has_inflation_rate": {
+			      "Binding": {
+			        "ConceptualEntity": "students"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "student": {
+			          "Target": {
+			            "Entity": "student"
+			          }
+			        },
+			        "student.inflation_rate": {
+			          "Target": {
+			            "Entity": "student.inflation_rate"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "student"
+			            },
+			            "Object": {
+			              "Role": "student.inflation_rate"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "students_have_inflation_rates"
+			        }
+			      ]
+			    },
+			    "student_has_unemployment_rate": {
+			      "Binding": {
+			        "ConceptualEntity": "students"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "student": {
+			          "Target": {
+			            "Entity": "student"
+			          }
+			        },
+			        "student.unemployment_rate": {
+			          "Target": {
+			            "Entity": "student.unemployment_rate"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "student"
+			            },
+			            "Object": {
+			              "Role": "student.unemployment_rate"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "students_have_unemployment_rates"
+			        }
+			      ]
+			    },
+			    "student_has_curricular_units_2nd_sem_without_evaluations": {
+			      "Binding": {
+			        "ConceptualEntity": "students"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "student": {
+			          "Target": {
+			            "Entity": "student"
+			          }
+			        },
+			        "student.curricular_units_2nd_sem_without_evaluations": {
+			          "Target": {
+			            "Entity": "student.curricular_units_2nd_sem_without_evaluations"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "student"
+			            },
+			            "Object": {
+			              "Role": "student.curricular_units_2nd_sem_without_evaluations"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "students_have_curricular_units_2nd_sem_without_evaluations"
+			        }
+			      ]
+			    },
+			    "student_has_curricular_units_2nd_sem_grade": {
+			      "Binding": {
+			        "ConceptualEntity": "students"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "student": {
+			          "Target": {
+			            "Entity": "student"
+			          }
+			        },
+			        "student.curricular_units_2nd_sem_grade": {
+			          "Target": {
+			            "Entity": "student.curricular_units_2nd_sem_grade"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "student"
+			            },
+			            "Object": {
+			              "Role": "student.curricular_units_2nd_sem_grade"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "students_have_curricular_units_2nd_sem_grade"
+			        }
+			      ]
+			    },
+			    "student_has_curricular_units_2nd_sem_approved": {
+			      "Binding": {
+			        "ConceptualEntity": "students"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "student": {
+			          "Target": {
+			            "Entity": "student"
+			          }
+			        },
+			        "student.curricular_units_2nd_sem_approved": {
+			          "Target": {
+			            "Entity": "student.curricular_units_2nd_sem_approved"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "student"
+			            },
+			            "Object": {
+			              "Role": "student.curricular_units_2nd_sem_approved"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "students_have_curricular_units_2nd_sem_approved"
+			        }
+			      ]
+			    },
+			    "student_has_curricular_units_2nd_sem_evaluations": {
+			      "Binding": {
+			        "ConceptualEntity": "students"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "student": {
+			          "Target": {
+			            "Entity": "student"
+			          }
+			        },
+			        "student.curricular_units_2nd_sem_evaluations": {
+			          "Target": {
+			            "Entity": "student.curricular_units_2nd_sem_evaluations"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "student"
+			            },
+			            "Object": {
+			              "Role": "student.curricular_units_2nd_sem_evaluations"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "students_have_curricular_units_2nd_sem_evaluations"
+			        }
+			      ]
+			    },
+			    "student_has_curricular_units_2nd_sem_enrolled": {
+			      "Binding": {
+			        "ConceptualEntity": "students"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "student": {
+			          "Target": {
+			            "Entity": "student"
+			          }
+			        },
+			        "student.curricular_units_2nd_sem_enrolled": {
+			          "Target": {
+			            "Entity": "student.curricular_units_2nd_sem_enrolled"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "student"
+			            },
+			            "Object": {
+			              "Role": "student.curricular_units_2nd_sem_enrolled"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "students_have_curricular_units_2nd_sem_enrolled"
+			        }
+			      ]
+			    },
+			    "student_has_curricular_units_2nd_sem_credited": {
+			      "Binding": {
+			        "ConceptualEntity": "students"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "student": {
+			          "Target": {
+			            "Entity": "student"
+			          }
+			        },
+			        "student.curricular_units_2nd_sem_credited": {
+			          "Target": {
+			            "Entity": "student.curricular_units_2nd_sem_credited"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "student"
+			            },
+			            "Object": {
+			              "Role": "student.curricular_units_2nd_sem_credited"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "students_have_curricular_units_2nd_sem_credited"
+			        }
+			      ]
+			    },
+			    "student_has_curricular_units_1st_sem_without_evaluations": {
+			      "Binding": {
+			        "ConceptualEntity": "students"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "student": {
+			          "Target": {
+			            "Entity": "student"
+			          }
+			        },
+			        "student.curricular_units_1st_sem_without_evaluations": {
+			          "Target": {
+			            "Entity": "student.curricular_units_1st_sem_without_evaluations"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "student"
+			            },
+			            "Object": {
+			              "Role": "student.curricular_units_1st_sem_without_evaluations"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "students_have_curricular_units_1st_sem_without_evaluations"
+			        }
+			      ]
+			    },
+			    "student_has_curricular_units_1st_sem_grade": {
+			      "Binding": {
+			        "ConceptualEntity": "students"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "student": {
+			          "Target": {
+			            "Entity": "student"
+			          }
+			        },
+			        "student.curricular_units_1st_sem_grade": {
+			          "Target": {
+			            "Entity": "student.curricular_units_1st_sem_grade"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "student"
+			            },
+			            "Object": {
+			              "Role": "student.curricular_units_1st_sem_grade"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "students_have_curricular_units_1st_sem_grade"
+			        }
+			      ]
+			    },
+			    "student_has_curricular_units_1st_sem_approved": {
+			      "Binding": {
+			        "ConceptualEntity": "students"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "student": {
+			          "Target": {
+			            "Entity": "student"
+			          }
+			        },
+			        "student.curricular_units_1st_sem_approved": {
+			          "Target": {
+			            "Entity": "student.curricular_units_1st_sem_approved"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "student"
+			            },
+			            "Object": {
+			              "Role": "student.curricular_units_1st_sem_approved"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "students_have_curricular_units_1st_sem_approved"
+			        }
+			      ]
+			    },
+			    "student_has_curricular_units_1st_sem_evaluations": {
+			      "Binding": {
+			        "ConceptualEntity": "students"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "student": {
+			          "Target": {
+			            "Entity": "student"
+			          }
+			        },
+			        "student.curricular_units_1st_sem_evaluations": {
+			          "Target": {
+			            "Entity": "student.curricular_units_1st_sem_evaluations"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "student"
+			            },
+			            "Object": {
+			              "Role": "student.curricular_units_1st_sem_evaluations"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "students_have_curricular_units_1st_sem_evaluations"
+			        }
+			      ]
+			    },
+			    "student_has_curricular_units_1st_sem_enrolled": {
+			      "Binding": {
+			        "ConceptualEntity": "students"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "student": {
+			          "Target": {
+			            "Entity": "student"
+			          }
+			        },
+			        "student.curricular_units_1st_sem_enrolled": {
+			          "Target": {
+			            "Entity": "student.curricular_units_1st_sem_enrolled"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "student"
+			            },
+			            "Object": {
+			              "Role": "student.curricular_units_1st_sem_enrolled"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "students_have_curricular_units_1st_sem_enrolled"
+			        }
+			      ]
+			    },
+			    "student_has_curricular_units_1st_sem_credited": {
+			      "Binding": {
+			        "ConceptualEntity": "students"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "student": {
+			          "Target": {
+			            "Entity": "student"
+			          }
+			        },
+			        "student.curricular_units_1st_sem_credited": {
+			          "Target": {
+			            "Entity": "student.curricular_units_1st_sem_credited"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "student"
+			            },
+			            "Object": {
+			              "Role": "student.curricular_units_1st_sem_credited"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "students_have_curricular_units_1st_sem_credited"
+			        }
+			      ]
+			    },
+			    "student_has_international": {
+			      "Binding": {
+			        "ConceptualEntity": "students"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "student": {
+			          "Target": {
+			            "Entity": "student"
+			          }
+			        },
+			        "student.international": {
+			          "Target": {
+			            "Entity": "student.international"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "student"
+			            },
+			            "Object": {
+			              "Role": "student.international"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "students_have_internationals"
+			        }
+			      ]
+			    },
+			    "student_has_age_at_enrollment": {
+			      "Binding": {
+			        "ConceptualEntity": "students"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "student": {
+			          "Target": {
+			            "Entity": "student"
+			          }
+			        },
+			        "student.age_at_enrollment": {
+			          "Target": {
+			            "Entity": "student.age_at_enrollment"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "student"
+			            },
+			            "Object": {
+			              "Role": "student.age_at_enrollment"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "students_have_age_at_enrollment"
+			        },
+			        {
+			          "Adjective": {
+			            "Subject": {
+			              "Role": "student"
+			            },
+			            "Adjectives": [
+			              {
+			                "old": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Antonyms": [
+			              {
+			                "young": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Measurement": {
+			              "Role": "student.age_at_enrollment"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "age_at_enrollment_indicates_how_old_students_are"
+			        }
+			      ]
+			    },
+			    "student_has_scholarship_holder": {
+			      "Binding": {
+			        "ConceptualEntity": "students"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "student": {
+			          "Target": {
+			            "Entity": "student"
+			          }
+			        },
+			        "student.scholarship_holder": {
+			          "Target": {
+			            "Entity": "student.scholarship_holder"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "student"
+			            },
+			            "Object": {
+			              "Role": "student.scholarship_holder"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "students_have_scholarship_holders"
+			        }
+			      ]
+			    },
+			    "student_has_gender": {
+			      "Binding": {
+			        "ConceptualEntity": "students"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "student": {
+			          "Target": {
+			            "Entity": "student"
+			          }
+			        },
+			        "student.gender": {
+			          "Target": {
+			            "Entity": "student.gender"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "student"
+			            },
+			            "Object": {
+			              "Role": "student.gender"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "students_have_genders"
+			        }
+			      ]
+			    },
+			    "student_has_tuition_fee_up_to_date": {
+			      "Binding": {
+			        "ConceptualEntity": "students"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "student": {
+			          "Target": {
+			            "Entity": "student"
+			          }
+			        },
+			        "student.tuition_fee_up_to_date": {
+			          "Target": {
+			            "Entity": "student.tuition_fee_up_to_date"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "student"
+			            },
+			            "Object": {
+			              "Role": "student.tuition_fee_up_to_date"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "students_have_tuition_fee_up_to_date"
+			        }
+			      ]
+			    },
+			    "student_has_debtor": {
+			      "Binding": {
+			        "ConceptualEntity": "students"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "student": {
+			          "Target": {
+			            "Entity": "student"
+			          }
+			        },
+			        "student.debtor": {
+			          "Target": {
+			            "Entity": "student.debtor"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "student"
+			            },
+			            "Object": {
+			              "Role": "student.debtor"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "students_have_debtors"
+			        }
+			      ]
+			    },
+			    "student_has_educational_special_need": {
+			      "Binding": {
+			        "ConceptualEntity": "students"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "student": {
+			          "Target": {
+			            "Entity": "student"
+			          }
+			        },
+			        "student.educational_special_need": {
+			          "Target": {
+			            "Entity": "student.educational_special_need"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "student"
+			            },
+			            "Object": {
+			              "Role": "student.educational_special_need"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "students_have_educational_special_needs"
+			        }
+			      ]
+			    },
+			    "student_has_displaced": {
+			      "Binding": {
+			        "ConceptualEntity": "students"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "student": {
+			          "Target": {
+			            "Entity": "student"
+			          }
+			        },
+			        "student.displaced": {
+			          "Target": {
+			            "Entity": "student.displaced"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "student"
+			            },
+			            "Object": {
+			              "Role": "student.displaced"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "students_have_displaced"
+			        },
+			        {
+			          "Adjective": {
+			            "Subject": {
+			              "Role": "student"
+			            },
+			            "Adjectives": [
+			              {
+			                "displaced": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Measurement": {
+			              "Role": "student.displaced"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "displaced_indicates_how_displaced_students_are"
+			        }
+			      ]
+			    },
+			    "student_has_admission_grade": {
+			      "Binding": {
+			        "ConceptualEntity": "students"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "student": {
+			          "Target": {
+			            "Entity": "student"
+			          }
+			        },
+			        "student.admission_grade": {
+			          "Target": {
+			            "Entity": "student.admission_grade"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "student"
+			            },
+			            "Object": {
+			              "Role": "student.admission_grade"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "students_have_admission_grades"
+			        }
+			      ]
+			    },
+			    "student_has_fathers_occupation": {
+			      "Binding": {
+			        "ConceptualEntity": "students"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "student": {
+			          "Target": {
+			            "Entity": "student"
+			          }
+			        },
+			        "student.fathers_occupation": {
+			          "Target": {
+			            "Entity": "student.fathers_occupation"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "student"
+			            },
+			            "Object": {
+			              "Role": "student.fathers_occupation"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "students_have_fathers_occupation"
+			        }
+			      ]
+			    },
+			    "student_has_mothers_occupation": {
+			      "Binding": {
+			        "ConceptualEntity": "students"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "student": {
+			          "Target": {
+			            "Entity": "student"
+			          }
+			        },
+			        "student.mothers_occupation": {
+			          "Target": {
+			            "Entity": "student.mothers_occupation"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "student"
+			            },
+			            "Object": {
+			              "Role": "student.mothers_occupation"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "students_have_mothers_occupation"
+			        }
+			      ]
+			    },
+			    "student_has_fathers_qualification": {
+			      "Binding": {
+			        "ConceptualEntity": "students"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "student": {
+			          "Target": {
+			            "Entity": "student"
+			          }
+			        },
+			        "student.fathers_qualification": {
+			          "Target": {
+			            "Entity": "student.fathers_qualification"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "student"
+			            },
+			            "Object": {
+			              "Role": "student.fathers_qualification"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "students_have_fathers_qualification"
+			        }
+			      ]
+			    },
+			    "student_has_mothers_qualification": {
+			      "Binding": {
+			        "ConceptualEntity": "students"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "student": {
+			          "Target": {
+			            "Entity": "student"
+			          }
+			        },
+			        "student.mothers_qualification": {
+			          "Target": {
+			            "Entity": "student.mothers_qualification"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "student"
+			            },
+			            "Object": {
+			              "Role": "student.mothers_qualification"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "students_have_mothers_qualification"
+			        }
+			      ]
+			    },
+			    "student_has_nacionality": {
+			      "Binding": {
+			        "ConceptualEntity": "students"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "student": {
+			          "Target": {
+			            "Entity": "student"
+			          }
+			        },
+			        "student.nacionality": {
+			          "Target": {
+			            "Entity": "student.nacionality"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "student"
+			            },
+			            "Object": {
+			              "Role": "student.nacionality"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "students_have_nacionalities"
+			        }
+			      ]
+			    },
+			    "student_has_previous_qualification_grade": {
+			      "Binding": {
+			        "ConceptualEntity": "students"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "student": {
+			          "Target": {
+			            "Entity": "student"
+			          }
+			        },
+			        "student.previous_qualification_grade": {
+			          "Target": {
+			            "Entity": "student.previous_qualification_grade"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "student"
+			            },
+			            "Object": {
+			              "Role": "student.previous_qualification_grade"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "students_have_previous_qualification_grade"
+			        }
+			      ]
+			    },
+			    "student_has_previous_qualification": {
+			      "Binding": {
+			        "ConceptualEntity": "students"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "student": {
+			          "Target": {
+			            "Entity": "student"
+			          }
+			        },
+			        "student.previous_qualification": {
+			          "Target": {
+			            "Entity": "student.previous_qualification"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "student"
+			            },
+			            "Object": {
+			              "Role": "student.previous_qualification"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "students_have_previous_qualifications"
+			        }
+			      ]
+			    },
+			    "student_has_daytime_evening_attendance": {
+			      "Binding": {
+			        "ConceptualEntity": "students"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "student": {
+			          "Target": {
+			            "Entity": "student"
+			          }
+			        },
+			        "student.daytime_evening_attendance": {
+			          "Target": {
+			            "Entity": "student.daytime_evening_attendance"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "student"
+			            },
+			            "Object": {
+			              "Role": "student.daytime_evening_attendance"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "students_have_daytime_evening_attendances"
+			        }
+			      ]
+			    },
+			    "student_has_course": {
+			      "Binding": {
+			        "ConceptualEntity": "students"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "student": {
+			          "Target": {
+			            "Entity": "student"
+			          }
+			        },
+			        "student.course": {
+			          "Target": {
+			            "Entity": "student.course"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "student"
+			            },
+			            "Object": {
+			              "Role": "student.course"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "students_have_courses"
+			        }
+			      ]
+			    },
+			    "student_has_application_order": {
+			      "Binding": {
+			        "ConceptualEntity": "students"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "student": {
+			          "Target": {
+			            "Entity": "student"
+			          }
+			        },
+			        "student.application_order": {
+			          "Target": {
+			            "Entity": "student.application_order"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "student"
+			            },
+			            "Object": {
+			              "Role": "student.application_order"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "students_have_application_orders"
+			        }
+			      ]
+			    },
+			    "student_has_application_mode": {
+			      "Binding": {
+			        "ConceptualEntity": "students"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "student": {
+			          "Target": {
+			            "Entity": "student"
+			          }
+			        },
+			        "student.application_mode": {
+			          "Target": {
+			            "Entity": "student.application_mode"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "student"
+			            },
+			            "Object": {
+			              "Role": "student.application_mode"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "students_have_application_modes"
+			        }
+			      ]
+			    },
+			    "student_has_marital_status": {
+			      "Binding": {
+			        "ConceptualEntity": "students"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "student": {
+			          "Target": {
+			            "Entity": "student"
+			          }
+			        },
+			        "student.marital_status": {
+			          "Target": {
+			            "Entity": "student.marital_status"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "student"
+			            },
+			            "Object": {
+			              "Role": "student.marital_status"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "students_have_marital_statuses"
+			        }
+			      ]
+			    },
+			    "student_has_student_prediction_dropout_students_display": {
+			      "Binding": {
+			        "ConceptualEntity": "students"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "student": {
+			          "Target": {
+			            "Entity": "student"
+			          }
+			        },
+			        "student_prediction.dropout_students_display": {
+			          "Target": {
+			            "Entity": "student_prediction.dropout_students_display"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "student"
+			            },
+			            "Object": {
+			              "Role": "student_prediction.dropout_students_display"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "students_have_dropout_students_display"
+			        }
+			      ]
+			    },
+			    "student_has_student_prediction_enrolled_students_display": {
+			      "Binding": {
+			        "ConceptualEntity": "students"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "student": {
+			          "Target": {
+			            "Entity": "student"
+			          }
+			        },
+			        "student_prediction.enrolled_students_display": {
+			          "Target": {
+			            "Entity": "student_prediction.enrolled_students_display"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "student"
+			            },
+			            "Object": {
+			              "Role": "student_prediction.enrolled_students_display"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "students_have_enrolled_students_display"
+			        }
+			      ]
+			    },
+			    "student_has_student_prediction": {
+			      "Binding": {
+			        "ConceptualEntity": "students"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "student": {
+			          "Target": {
+			            "Entity": "student"
+			          }
+			        },
+			        "student_prediction": {
+			          "Target": {
+			            "Entity": "student_prediction"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "student"
+			            },
+			            "Object": {
+			              "Role": "student_prediction"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "students_have_student_predictions"
+			        }
+			      ]
+			    },
+			    "student_prediction_has_student": {
+			      "Binding": {
+			        "ConceptualEntity": "student_predictions"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "student_prediction": {
+			          "Target": {
+			            "Entity": "student_prediction"
+			          }
+			        },
+			        "student": {
+			          "Target": {
+			            "Entity": "student"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "student_prediction"
+			            },
+			            "Object": {
+			              "Role": "student"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "student_predictions_have_students"
+			        }
+			      ]
+			    }
+			  },
+			  "Agents": {
+			    "Internal": {
+			      "Version": "1.1.0"
+			    }
+			  }
+			}
+		contentType: json
+
