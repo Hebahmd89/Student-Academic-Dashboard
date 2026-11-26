@@ -3,7 +3,7 @@
   "name": "bf9d63abf9ce2bd2d6e6",
   "position": {
     "x": 288,
-    "y": 112.00000000000001,
+    "y": 112,
     "z": 16000,
     "height": 192,
     "width": 1136,
@@ -144,7 +144,14 @@
             "innerPadding": {
               "expr": {
                 "Literal": {
-                  "Value": "36L"
+                  "Value": "0L"
+                }
+              }
+            },
+            "outerPadding": {
+              "expr": {
+                "Literal": {
+                  "Value": "74L"
                 }
               }
             }
@@ -157,7 +164,21 @@
             "stackedGapSize": {
               "expr": {
                 "Literal": {
-                  "Value": "2D"
+                  "Value": "3D"
+                }
+              }
+            },
+            "seriesOrderReversed": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "seriesOrderSorted": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
                 }
               }
             }

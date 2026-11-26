@@ -2,7 +2,7 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "da1e6e15a2d10986d2d1",
   "position": {
-    "x": 288,
+    "x": 304,
     "y": 720,
     "z": 11000,
     "height": 208,
@@ -23,13 +23,13 @@
                       "Entity": "students"
                     }
                   },
-                  "Property": "Semester 2 Enrollment Level"
+                  "Property": "Semester 1 Enrollment Level"
                 }
               },
-              "queryRef": "students.Semester 2 Enrollment Level",
-              "nativeQueryRef": "Semester 2",
+              "queryRef": "students.Semester 1 Enrollment Level",
+              "nativeQueryRef": "Semester 1",
               "active": true,
-              "displayName": "Semester 2"
+              "displayName": "Semester 1"
             }
           ],
           "fieldParameters": [

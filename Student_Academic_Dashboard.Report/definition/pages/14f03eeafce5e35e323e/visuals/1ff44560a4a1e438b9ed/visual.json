@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "1ff44560a4a1e438b9ed",
   "position": {
-    "x": 495.99999999999994,
+    "x": 432,
     "y": 672,
     "z": 15000,
     "height": 48,
-    "width": 1376,
+    "width": 1472,
     "tabOrder": 14000
   },
   "visual": {
@@ -88,7 +88,7 @@
                           [
                             {
                               "Literal": {
-                                "Value": "'''students''[Semester 2 Enrollment Level]'"
+                                "Value": "'''students''[Semester 1 Enrollment Level]'"
                               }
                             }
                           ]
@@ -116,7 +116,7 @@
                                 "0": [
                                   {
                                     "Literal": {
-                                      "Value": "'''students''[Semester 2 Enrollment Level]'"
+                                      "Value": "'''students''[Semester 1 Enrollment Level]'"
                                     }
                                   }
                                 ]
@@ -140,7 +140,7 @@
                         },
                         "valueMap": [
                           {
-                            "0": "Semester 2"
+                            "0": "Semester 1"
                           }
                         ]
                       }
