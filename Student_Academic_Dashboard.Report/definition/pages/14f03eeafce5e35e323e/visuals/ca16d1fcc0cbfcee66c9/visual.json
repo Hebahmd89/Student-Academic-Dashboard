@@ -17,21 +17,16 @@
           "projections": [
             {
               "field": {
-                "Aggregation": {
+                "Measure": {
                   "Expression": {
-                    "Column": {
-                      "Expression": {
-                        "SourceRef": {
-                          "Entity": "student_predictions"
-                        }
-                      },
-                      "Property": "Student ID"
+                    "SourceRef": {
+                      "Entity": "student_predictions"
                     }
                   },
-                  "Function": 5
+                  "Property": "Correctly Identified Dropout Cases Count"
                 }
               },
-              "queryRef": "CountNonNull(student_predictions.Student ID)",
+              "queryRef": "student_predictions.Correctly Identified Dropout Cases Count",
               "nativeQueryRef": "Correctly Identified Dropout Cases",
               "displayName": "Correctly Identified Dropout Cases"
             }
@@ -39,26 +34,6 @@
         }
       },
       "sortDefinition": {
-        "sort": [
-          {
-            "field": {
-              "Aggregation": {
-                "Expression": {
-                  "Column": {
-                    "Expression": {
-                      "SourceRef": {
-                        "Entity": "student_predictions"
-                      }
-                    },
-                    "Property": "Student ID"
-                  }
-                },
-                "Function": 5
-              }
-            },
-            "direction": "Descending"
-          }
-        ],
         "isDefaultSort": true
       }
     },

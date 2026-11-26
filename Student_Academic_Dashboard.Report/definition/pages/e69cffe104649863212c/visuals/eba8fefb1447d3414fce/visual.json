@@ -23,13 +23,13 @@
                       "Entity": "students"
                     }
                   },
-                  "Property": "Semester 1 Grade Range"
+                  "Property": "Semester 2 Grade Range"
                 }
               },
-              "queryRef": "students.Semester 1 Grade Range",
-              "nativeQueryRef": "Semester 1",
+              "queryRef": "students.Semester 2 Grade Range",
+              "nativeQueryRef": "Semester 2",
               "active": true,
-              "displayName": "Semester 1"
+              "displayName": "Semester 2"
             }
           ],
           "fieldParameters": [
@@ -45,7 +45,8 @@
                 }
               },
               "index": 0,
-              "length": 1
+              "length": 1,
+              "sortDirection": "Ascending"
             }
           ]
         },
@@ -104,19 +105,18 @@
         "sort": [
           {
             "field": {
-              "Measure": {
+              "Column": {
                 "Expression": {
                   "SourceRef": {
-                    "Entity": "student_predictions"
+                    "Entity": "students"
                   }
                 },
-                "Property": "Dropout Rate"
+                "Property": "Semester 2 Grade Range"
               }
             },
-            "direction": "Descending"
+            "direction": "Ascending"
           }
-        ],
-        "isDefaultSort": true
+        ]
       }
     },
     "objects": {
@@ -337,6 +337,20 @@
                   "Value": "true"
                 }
               }
+            },
+            "start": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "end": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
             }
           }
         }
@@ -470,93 +484,6 @@
           }
         },
         "type": "TopN",
-        "filter": {
-          "Version": 2,
-          "From": [
-            {
-              "Name": "subquery",
-              "Expression": {
-                "Subquery": {
-                  "Query": {
-                    "Version": 2,
-                    "From": [
-                      {
-                        "Name": "s",
-                        "Entity": "students",
-                        "Type": 0
-                      },
-                      {
-                        "Name": "s1",
-                        "Entity": "student_predictions",
-                        "Type": 0
-                      }
-                    ],
-                    "Select": [
-                      {
-                        "Column": {
-                          "Expression": {
-                            "SourceRef": {
-                              "Source": "s"
-                            }
-                          },
-                          "Property": "Academic Program"
-                        },
-                        "Name": "field"
-                      }
-                    ],
-                    "OrderBy": [
-                      {
-                        "Direction": 2,
-                        "Expression": {
-                          "Measure": {
-                            "Expression": {
-                              "SourceRef": {
-                                "Source": "s1"
-                              }
-                            },
-                            "Property": "Dropout Rate"
-                          }
-                        }
-                      }
-                    ],
-                    "Top": 4
-                  }
-                }
-              },
-              "Type": 2
-            },
-            {
-              "Name": "s",
-              "Entity": "students",
-              "Type": 0
-            }
-          ],
-          "Where": [
-            {
-              "Condition": {
-                "In": {
-                  "Expressions": [
-                    {
-                      "Column": {
-                        "Expression": {
-                          "SourceRef": {
-                            "Source": "s"
-                          }
-                        },
-                        "Property": "Academic Program"
-                      }
-                    }
-                  ],
-                  "Table": {
-                    "SourceRef": {
-                      "Source": "subquery"
-                    }
-                  }
-                }
-              }
-            }
-          ]
-        },
         "howCreated": "User"
       }
     ]

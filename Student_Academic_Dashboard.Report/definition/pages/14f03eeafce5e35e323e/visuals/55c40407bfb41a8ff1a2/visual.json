@@ -23,13 +23,13 @@
                       "Entity": "students"
                     }
                   },
-                  "Property": "Semester 1 Approval Level"
+                  "Property": "First Year Approval Level"
                 }
               },
-              "queryRef": "students.Semester 1 Approval Level",
-              "nativeQueryRef": "Semester 1",
+              "queryRef": "students.First Year Approval Level",
+              "nativeQueryRef": "First Year",
               "active": true,
-              "displayName": "Semester 1"
+              "displayName": "First Year"
             }
           ],
           "fieldParameters": [
@@ -56,6 +56,20 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
+                      "Entity": "student_predictions"
+                    }
+                  },
+                  "Property": "Total Students Count"
+                }
+              },
+              "queryRef": "student_predictions.Total Students Count",
+              "nativeQueryRef": "Total Students Count"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
                       "Entity": "students"
                     }
                   },
@@ -64,25 +78,6 @@
               },
               "queryRef": "students.Dropout Students Count",
               "nativeQueryRef": "Dropout Students Count"
-            },
-            {
-              "field": {
-                "Aggregation": {
-                  "Expression": {
-                    "Column": {
-                      "Expression": {
-                        "SourceRef": {
-                          "Entity": "students"
-                        }
-                      },
-                      "Property": "Student ID"
-                    }
-                  },
-                  "Function": 5
-                }
-              },
-              "queryRef": "CountNonNull(students.Student ID)",
-              "nativeQueryRef": "Count of Student ID"
             }
           ]
         },

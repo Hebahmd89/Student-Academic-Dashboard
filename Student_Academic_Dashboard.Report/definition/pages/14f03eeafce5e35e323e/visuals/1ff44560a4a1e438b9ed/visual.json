@@ -88,7 +88,7 @@
                           [
                             {
                               "Literal": {
-                                "Value": "'''students''[Semester 1 Enrollment Level]'"
+                                "Value": "'''students''[Semester 2 Enrollment Level]'"
                               }
                             }
                           ]
@@ -116,7 +116,7 @@
                                 "0": [
                                   {
                                     "Literal": {
-                                      "Value": "'''students''[Semester 1 Enrollment Level]'"
+                                      "Value": "'''students''[Semester 2 Enrollment Level]'"
                                     }
                                   }
                                 ]
@@ -140,7 +140,7 @@
                         },
                         "valueMap": [
                           {
-                            "0": "Semester 1"
+                            "0": "Semester 2"
                           }
                         ]
                       }

@@ -23,13 +23,13 @@
                       "Entity": "students"
                     }
                   },
-                  "Property": "Semester 1 Enrollment Level"
+                  "Property": "Semester 2 Enrollment Level"
                 }
               },
-              "queryRef": "students.Semester 1 Enrollment Level",
-              "nativeQueryRef": "Semester 1",
+              "queryRef": "students.Semester 2 Enrollment Level",
+              "nativeQueryRef": "Semester 2",
               "active": true,
-              "displayName": "Semester 1"
+              "displayName": "Semester 2"
             }
           ],
           "fieldParameters": [
@@ -67,22 +67,17 @@
             },
             {
               "field": {
-                "Aggregation": {
+                "Measure": {
                   "Expression": {
-                    "Column": {
-                      "Expression": {
-                        "SourceRef": {
-                          "Entity": "students"
-                        }
-                      },
-                      "Property": "Student ID"
+                    "SourceRef": {
+                      "Entity": "student_predictions"
                     }
                   },
-                  "Function": 5
+                  "Property": "Total Students Count"
                 }
               },
-              "queryRef": "CountNonNull(students.Student ID)",
-              "nativeQueryRef": "Count of Student ID"
+              "queryRef": "student_predictions.Total Students Count",
+              "nativeQueryRef": "Total Students Count"
             }
           ]
         },

@@ -3,19 +3,147 @@
   "displayName": "Reset Filters",
   "name": "9a6e07a4545e902e1aa6",
   "options": {
-    "targetVisualNames": []
+    "applyOnlyToTargetVisuals": true,
+    "targetVisualNames": [
+      "1c7edc9fe64efaf42354",
+      "6e67d54a5ae575406d6b",
+      "22f4649b3faf265cbdd4"
+    ],
+    "suppressDisplay": true
   },
   "explorationState": {
-    "version": "1.3",
+    "version": "1.40",
     "activeSection": "e69cffe104649863212c",
     "sections": {
       "e69cffe104649863212c": {
         "visualContainers": {
+          "0791c7cf176291a8ba66": {
+            "singleVisual": {
+              "visualType": "textbox",
+              "objects": {}
+            }
+          },
+          "1c7edc9fe64efaf42354": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "67fc35758049d84d53c7",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "students"
+                        }
+                      },
+                      "Property": "Academic Program"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "slicer",
+              "objects": {
+                "merge": {
+                  "data": [
+                    {
+                      "properties": {
+                        "mode": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Dropdown'"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              },
+              "activeProjections": {
+                "Values": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "students"
+                        }
+                      },
+                      "Property": "Academic Program"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "22f4649b3faf265cbdd4": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "5527e8a0becd81035f20",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "students"
+                        }
+                      },
+                      "Property": "Age Group"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "slicer",
+              "objects": {
+                "merge": {
+                  "data": [
+                    {
+                      "properties": {
+                        "mode": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Dropdown'"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              },
+              "activeProjections": {
+                "Values": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "students"
+                        }
+                      },
+                      "Property": "Age Group"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "31c9639fbcfab2056bb0": {
+            "singleVisual": {
+              "visualType": "shape",
+              "objects": {}
+            }
+          },
           "3695953cb5a96e4ec919": {
             "filters": {
               "byExpr": [
                 {
-                  "name": "db45317e601a3f256fab",
+                  "name": "bb03a1579699e7061c2f",
                   "type": "Advanced",
                   "expression": {
                     "Measure": {
@@ -36,11 +164,17 @@
               "objects": {}
             }
           },
+          "38146cb369fb57218ddc": {
+            "singleVisual": {
+              "visualType": "textbox",
+              "objects": {}
+            }
+          },
           "3d78998b71a5e65c3d28": {
             "filters": {
               "byExpr": [
                 {
-                  "name": "68be6d6d6a75c027f3d2",
+                  "name": "29890a9b2abf3bda38cb",
                   "type": "Categorical",
                   "expression": {
                     "Column": {
@@ -55,7 +189,7 @@
                   "howCreated": 0
                 },
                 {
-                  "name": "b24f195048d8155b9cf5",
+                  "name": "150df8871976903f4cd9",
                   "type": "Categorical",
                   "expression": {
                     "Column": {
@@ -70,7 +204,7 @@
                   "howCreated": 0
                 },
                 {
-                  "name": "d02e2928ef5556be2b6c",
+                  "name": "d203d77885d93dc05db5",
                   "type": "Advanced",
                   "expression": {
                     "Measure": {
@@ -124,7 +258,7 @@
             "filters": {
               "byExpr": [
                 {
-                  "name": "66456860ff82123550e7",
+                  "name": "080af1601d2ddd3cebf8",
                   "type": "Advanced",
                   "expression": {
                     "Measure": {
@@ -145,11 +279,17 @@
               "objects": {}
             }
           },
+          "466cd77ec3e55b47c8c4": {
+            "singleVisual": {
+              "visualType": "textbox",
+              "objects": {}
+            }
+          },
           "5c9686574efc5fea3125": {
             "filters": {
               "byExpr": [
                 {
-                  "name": "936661bfb3e0a97ab492",
+                  "name": "002520bc8d59ac08ec97",
                   "type": "Categorical",
                   "expression": {
                     "Column": {
@@ -164,7 +304,7 @@
                   "howCreated": 0
                 },
                 {
-                  "name": "64391804fad0cc5bab15",
+                  "name": "5df1df4691b4323a9796",
                   "type": "Categorical",
                   "expression": {
                     "Column": {
@@ -179,7 +319,7 @@
                   "howCreated": 0
                 },
                 {
-                  "name": "54d892272bc08ce62ab8",
+                  "name": "b57e83df738f43e796a0",
                   "type": "Advanced",
                   "expression": {
                     "Measure": {
@@ -335,22 +475,7 @@
                   "howCreated": 0
                 },
                 {
-                  "name": "0a7c76428799f988048f",
-                  "type": "Advanced",
-                  "expression": {
-                    "Measure": {
-                      "Expression": {
-                        "SourceRef": {
-                          "Entity": "student_predictions"
-                        }
-                      },
-                      "Property": "Dropout Rate"
-                    }
-                  },
-                  "howCreated": 0
-                },
-                {
-                  "name": "1fa63590a78994b53555",
+                  "name": "41251e12104aebf03d24",
                   "type": "Advanced",
                   "expression": {
                     "Measure": {
@@ -360,6 +485,36 @@
                         }
                       },
                       "Property": "Total Students Count"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "83b69b8205163727c191",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "students"
+                        }
+                      },
+                      "Property": "Dropout Students Count"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "9c726882e0b5cb77b892",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "student_predictions"
+                        }
+                      },
+                      "Property": "Dropout Rate"
                     }
                   },
                   "howCreated": 0
@@ -404,7 +559,7 @@
             "filters": {
               "byExpr": [
                 {
-                  "name": "be924d4e804af077b644",
+                  "name": "6851496144ac543649c5",
                   "type": "Advanced",
                   "expression": {
                     "Measure": {
@@ -425,11 +580,72 @@
               "objects": {}
             }
           },
+          "6e67d54a5ae575406d6b": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "5274f39e657c0eb5ec91",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "students"
+                        }
+                      },
+                      "Property": "Gender Label"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "slicer",
+              "objects": {
+                "merge": {
+                  "data": [
+                    {
+                      "properties": {
+                        "mode": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Dropdown'"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              },
+              "activeProjections": {
+                "Values": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "students"
+                        }
+                      },
+                      "Property": "Gender Label"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "70d98365fcf5e7d51dfb": {
+            "singleVisual": {
+              "visualType": "shape",
+              "objects": {}
+            }
+          },
           "9b7bd4ac57b27dfed0f6": {
             "filters": {
               "byExpr": [
                 {
-                  "name": "ee7e7a6cd100b32fe9a7",
+                  "name": "649fcf138ca899f388f5",
                   "type": "Advanced",
                   "expression": {
                     "Measure": {
@@ -450,168 +666,364 @@
               "objects": {}
             }
           },
-          "ad573e1b978f006f8ac5": {
-            "filters": {
-              "byExpr": [
-                {
-                  "name": "83342759ab9b714de95c",
-                  "type": "Categorical",
-                  "expression": {
-                    "Column": {
-                      "Expression": {
-                        "SourceRef": {
-                          "Entity": "students"
-                        }
-                      },
-                      "Property": "Target"
-                    }
-                  },
-                  "howCreated": 0
-                },
-                {
-                  "name": "64b80303efe7995f6e63",
-                  "type": "Advanced",
-                  "expression": {
-                    "Measure": {
-                      "Expression": {
-                        "SourceRef": {
-                          "Entity": "student_predictions"
-                        }
-                      },
-                      "Property": "Average Approved Courses"
-                    }
-                  },
-                  "howCreated": 0
-                }
-              ]
-            },
-            "singleVisual": {
-              "visualType": "clusteredColumnChart",
-              "objects": {},
-              "orderBy": [
-                {
-                  "Direction": 2,
-                  "Expression": {
-                    "Measure": {
-                      "Expression": {
-                        "SourceRef": {
-                          "Entity": "student_predictions"
-                        }
-                      },
-                      "Property": "Average Approved Courses"
-                    }
-                  }
-                }
-              ],
-              "activeProjections": {
-                "Category": [
-                  {
-                    "Column": {
-                      "Expression": {
-                        "SourceRef": {
-                          "Entity": "students"
-                        }
-                      },
-                      "Property": "Target"
-                    }
-                  }
-                ]
-              }
-            }
-          },
-          "dcd18e8a7110f97fb70b": {
-            "filters": {
-              "byExpr": [
-                {
-                  "name": "cfb6deb89de7f524e832",
-                  "type": "Categorical",
-                  "expression": {
-                    "Column": {
-                      "Expression": {
-                        "SourceRef": {
-                          "Entity": "students"
-                        }
-                      },
-                      "Property": "Target"
-                    }
-                  },
-                  "howCreated": 0
-                },
-                {
-                  "name": "8ce897a342290e4bfec8",
-                  "type": "Advanced",
-                  "expression": {
-                    "Measure": {
-                      "Expression": {
-                        "SourceRef": {
-                          "Entity": "student_predictions"
-                        }
-                      },
-                      "Property": "Average First Semester Grade"
-                    }
-                  },
-                  "howCreated": 0
-                }
-              ]
-            },
-            "singleVisual": {
-              "visualType": "clusteredColumnChart",
-              "objects": {},
-              "orderBy": [
-                {
-                  "Direction": 2,
-                  "Expression": {
-                    "Measure": {
-                      "Expression": {
-                        "SourceRef": {
-                          "Entity": "student_predictions"
-                        }
-                      },
-                      "Property": "Average First Semester Grade"
-                    }
-                  }
-                }
-              ],
-              "activeProjections": {
-                "Category": [
-                  {
-                    "Column": {
-                      "Expression": {
-                        "SourceRef": {
-                          "Entity": "students"
-                        }
-                      },
-                      "Property": "Target"
-                    }
-                  }
-                ]
-              }
-            }
-          },
           "a1760e99ad5e6df6cadc": {
             "singleVisual": {
               "visualType": "textbox",
               "objects": {}
             }
           },
-          "466cd77ec3e55b47c8c4": {
+          "aa91096ad564418ad03a": {
             "singleVisual": {
-              "visualType": "textbox",
+              "visualType": "actionButton",
               "objects": {}
             }
           },
-          "31c9639fbcfab2056bb0": {
-            "singleVisual": {
-              "visualType": "shape",
-              "objects": {}
-            }
-          },
-          "1c7edc9fe64efaf42354": {
+          "ad573e1b978f006f8ac5": {
             "filters": {
               "byExpr": [
                 {
-                  "name": "c646a2b4d3a33efc739c",
+                  "name": "351b670fb60a578cf8cf",
                   "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "students"
+                        }
+                      },
+                      "Property": "Attendance Schedule"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "e4f6c2930ce90fe62b25",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "students"
+                        }
+                      },
+                      "Property": "Dropout Students Count"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "45f433b82da5faf4e7f6",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "student_predictions"
+                        }
+                      },
+                      "Property": "Total Students Count"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "54c90ebeb02cdff44a4c",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "student_predictions"
+                        }
+                      },
+                      "Property": "Dropout Rate"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "clusteredBarChart",
+              "objects": {},
+              "orderBy": [
+                {
+                  "Direction": 2,
+                  "Expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "student_predictions"
+                        }
+                      },
+                      "Property": "Average Approved Courses"
+                    }
+                  }
+                }
+              ],
+              "activeProjections": {
+                "Category": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "students"
+                        }
+                      },
+                      "Property": "Attendance Schedule"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "c4ea71f375db49a55565": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "e975c3ea5ca5960f9044",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Academic Period"
+                        }
+                      },
+                      "Property": "Academic Period"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "slicer",
+              "objects": {
+                "merge": {
+                  "general": [
+                    {
+                      "properties": {
+                        "filter": {
+                          "filter": {
+                            "Version": 2,
+                            "From": [
+                              {
+                                "Name": "a",
+                                "Entity": "Academic Period",
+                                "Type": 0
+                              }
+                            ],
+                            "Where": [
+                              {
+                                "Condition": {
+                                  "In": {
+                                    "Expressions": [
+                                      {
+                                        "Column": {
+                                          "Expression": {
+                                            "SourceRef": {
+                                              "Source": "a"
+                                            }
+                                          },
+                                          "Property": "Academic Period Fields"
+                                        }
+                                      }
+                                    ],
+                                    "Values": [
+                                      [
+                                        {
+                                          "Literal": {
+                                            "Value": "'''students''[Semester 2 Grade Range]'"
+                                          }
+                                        }
+                                      ]
+                                    ]
+                                  }
+                                }
+                              }
+                            ]
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "data": [
+                    {
+                      "properties": {
+                        "mode": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Basic'"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "selection": [
+                    {
+                      "properties": {
+                        "strictSingleSelect": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "true"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              },
+              "activeProjections": {
+                "Values": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Academic Period"
+                        }
+                      },
+                      "Property": "Academic Period"
+                    }
+                  }
+                ]
+              },
+              "cachedFilterDisplayItems": [
+                {
+                  "id": {
+                    "scopeId": {
+                      "Comparison": {
+                        "ComparisonKind": 0,
+                        "Left": {
+                          "Column": {
+                            "Expression": {
+                              "SourceRef": {
+                                "Entity": "Academic Period"
+                              }
+                            },
+                            "Property": "Academic Period Fields"
+                          }
+                        },
+                        "Right": {
+                          "Literal": {
+                            "Value": "'''students''[Semester 2 Grade Range]'"
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "displayName": "Semester 2"
+                }
+              ]
+            }
+          },
+          "dcd18e8a7110f97fb70b": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "9ac02c28c2e26d34a28b",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "students"
+                        }
+                      },
+                      "Property": "Admission Grade Range"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "8d584bcbc4e4f79c4695",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "student_predictions"
+                        }
+                      },
+                      "Property": "Total Students Count"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "a588ec94368506a74384",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "students"
+                        }
+                      },
+                      "Property": "Dropout Students Count"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "b7b04ef5da079727b3f2",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "student_predictions"
+                        }
+                      },
+                      "Property": "Dropout Rate"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "clusteredColumnChart",
+              "objects": {},
+              "orderBy": [
+                {
+                  "Direction": 2,
+                  "Expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "student_predictions"
+                        }
+                      },
+                      "Property": "Average First Semester Grade"
+                    }
+                  }
+                }
+              ],
+              "activeProjections": {
+                "Category": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "students"
+                        }
+                      },
+                      "Property": "Admission Grade Range"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "eba8fefb1447d3414fce": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "05d4c72c805285670c95",
+                  "type": "TopN",
                   "expression": {
                     "Column": {
                       "Expression": {
@@ -622,50 +1034,55 @@
                       "Property": "Academic Program"
                     }
                   },
-                  "howCreated": 0
-                }
-              ]
-            },
-            "singleVisual": {
-              "visualType": "slicer",
-              "objects": {
-                "merge": {
-                  "data": [
-                    {
-                      "properties": {
-                        "mode": {
-                          "expr": {
-                            "Literal": {
-                              "Value": "'Dropdown'"
-                            }
-                          }
-                        }
-                      }
-                    }
-                  ]
-                }
-              },
-              "activeProjections": {
-                "Values": [
-                  {
-                    "Column": {
+                  "howCreated": 1
+                },
+                {
+                  "name": "a3dba9090a236d0d2742",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
                       "Expression": {
                         "SourceRef": {
                           "Entity": "students"
                         }
                       },
-                      "Property": "Academic Program"
+                      "Property": "Dropout Students Count"
                     }
-                  }
-                ]
-              }
-            }
-          },
-          "6e67d54a5ae575406d6b": {
-            "filters": {
-              "byExpr": [
+                  },
+                  "howCreated": 0
+                },
                 {
-                  "name": "e9a1ccc5484ba74a475a",
+                  "name": "02f0cd26b0320372d4b2",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "student_predictions"
+                        }
+                      },
+                      "Property": "Total Students Count"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "50f4d90fd4b46b3c987a",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "student_predictions"
+                        }
+                      },
+                      "Property": "Dropout Rate"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "ededcdaad2ac1088a5ae",
                   "type": "Categorical",
                   "expression": {
                     "Column": {
@@ -674,7 +1091,7 @@
                           "Entity": "students"
                         }
                       },
-                      "Property": "Gender Label"
+                      "Property": "Semester 2 Grade Range"
                     }
                   },
                   "howCreated": 0
@@ -682,26 +1099,25 @@
               ]
             },
             "singleVisual": {
-              "visualType": "slicer",
-              "objects": {
-                "merge": {
-                  "data": [
-                    {
-                      "properties": {
-                        "mode": {
-                          "expr": {
-                            "Literal": {
-                              "Value": "'Dropdown'"
-                            }
-                          }
+              "visualType": "clusteredColumnChart",
+              "objects": {},
+              "orderBy": [
+                {
+                  "Direction": 1,
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "students"
                         }
-                      }
+                      },
+                      "Property": "Semester 2 Grade Range"
                     }
-                  ]
+                  }
                 }
-              },
+              ],
               "activeProjections": {
-                "Values": [
+                "Category": [
                   {
                     "Column": {
                       "Expression": {
@@ -709,54 +1125,13 @@
                           "Entity": "students"
                         }
                       },
-                      "Property": "Gender Label"
+                      "Property": "Semester 2 Grade Range"
                     }
                   }
                 ]
-              }
-            }
-          },
-          "22f4649b3faf265cbdd4": {
-            "filters": {
-              "byExpr": [
-                {
-                  "name": "aa10b80e4f046e847e15",
-                  "type": "Categorical",
-                  "expression": {
-                    "Column": {
-                      "Expression": {
-                        "SourceRef": {
-                          "Entity": "students"
-                        }
-                      },
-                      "Property": "Age Group"
-                    }
-                  },
-                  "howCreated": 0
-                }
-              ]
-            },
-            "singleVisual": {
-              "visualType": "slicer",
-              "objects": {
-                "merge": {
-                  "data": [
-                    {
-                      "properties": {
-                        "mode": {
-                          "expr": {
-                            "Literal": {
-                              "Value": "'Dropdown'"
-                            }
-                          }
-                        }
-                      }
-                    }
-                  ]
-                }
               },
-              "activeProjections": {
-                "Values": [
+              "projections": {
+                "Category": [
                   {
                     "Column": {
                       "Expression": {
@@ -764,63 +1139,61 @@
                           "Entity": "students"
                         }
                       },
-                      "Property": "Age Group"
+                      "Property": "Semester 2 Grade Range"
+                    }
+                  }
+                ],
+                "Tooltips": [
+                  {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "students"
+                        }
+                      },
+                      "Property": "Dropout Students Count"
+                    }
+                  },
+                  {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "student_predictions"
+                        }
+                      },
+                      "Property": "Total Students Count"
+                    }
+                  }
+                ],
+                "Y": [
+                  {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "student_predictions"
+                        }
+                      },
+                      "Property": "Dropout Rate"
                     }
                   }
                 ]
-              }
-            }
-          },
-          "e882fcc7eddd5baa88be": {
-            "filters": {
-              "byExpr": [
-                {
-                  "name": "e5535c772d9d499fa0ab",
-                  "type": "Categorical",
-                  "expression": {
-                    "Column": {
-                      "Expression": {
-                        "SourceRef": {
-                          "Entity": "students"
-                        }
-                      },
-                      "Property": "Target"
-                    }
-                  },
-                  "howCreated": 0
-                }
-              ]
-            },
-            "singleVisual": {
-              "visualType": "slicer",
-              "objects": {
-                "merge": {
-                  "data": [
-                    {
-                      "properties": {
-                        "mode": {
-                          "expr": {
-                            "Literal": {
-                              "Value": "'Dropdown'"
-                            }
-                          }
-                        }
-                      }
-                    }
-                  ]
-                }
               },
-              "activeProjections": {
-                "Values": [
+              "parameters": {
+                "Category": [
                   {
-                    "Column": {
-                      "Expression": {
-                        "SourceRef": {
-                          "Entity": "students"
-                        }
-                      },
-                      "Property": "Target"
-                    }
+                    "expr": {
+                      "Column": {
+                        "Expression": {
+                          "SourceRef": {
+                            "Entity": "Academic Period"
+                          }
+                        },
+                        "Property": "Academic Period"
+                      }
+                    },
+                    "index": 0,
+                    "length": 1,
+                    "sortDirection": 1
                   }
                 ]
               }

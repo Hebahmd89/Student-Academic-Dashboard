@@ -129,6 +129,45 @@ table student_predictions
 		formatString: 0.00%;-0.00%;0.00%
 		lineageTag: 1ed2ee82-4977-4e8e-82aa-afd4bdb854eb
 
+	measure 'Dropout Detection Subtitle' =
+			
+			VAR TotalCases =
+			    CALCULATE(
+			        COUNTROWS(student_predictions),
+			        student_predictions[Actual Outcome] = "Dropout"
+			    )
+			RETURN
+			    "Detection Results for "
+			    & FORMAT(TotalCases, "#,##0")
+			    & " Actual Dropout Cases"
+		lineageTag: c387ae8a-6513-4baa-af55-d2e407fef97e
+
+	measure 'Missed Dropout Cases Count' =
+			
+			COALESCE(
+			    CALCULATE(
+			        COUNTROWS(student_predictions),
+			        student_predictions[Actual Outcome] = "Dropout",
+			        student_predictions[Predicted Outcome] <> "Dropout"
+			    ),
+			    0
+			)
+		formatString: 0
+		lineageTag: d1139b21-11fc-4cca-a673-13414dadfcad
+
+	measure 'Correctly Identified Dropout Cases Count' =
+			
+			COALESCE(
+			    CALCULATE(
+			        COUNTROWS(student_predictions),
+			        student_predictions[Actual Outcome] = "Dropout",
+			        student_predictions[Predicted Outcome] = "Dropout"
+			    ),
+			    0
+			)
+		formatString: 0
+		lineageTag: c4511378-cafe-4f9e-8936-377919f2abc2
+
 	column 'Student ID'
 		dataType: int64
 		formatString: 0

@@ -93,7 +93,7 @@
                     "Entity": "student_predictions"
                   }
                 },
-                "Property": "Dropout Rate"
+                "Property": "Average Approved Courses"
               }
             },
             "direction": "Descending"
@@ -313,6 +313,13 @@
                   "Value": "1D"
                 }
               }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
             }
           }
         }
@@ -324,6 +331,13 @@
               "expr": {
                 "Literal": {
                   "Value": "24L"
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
                 }
               }
             }

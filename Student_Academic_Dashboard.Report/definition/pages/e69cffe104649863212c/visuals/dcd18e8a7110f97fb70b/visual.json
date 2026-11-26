@@ -82,6 +82,23 @@
             }
           ]
         }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "student_predictions"
+                  }
+                },
+                "Property": "Average First Semester Grade"
+              }
+            },
+            "direction": "Descending"
+          }
+        ]
       }
     },
     "objects": {

@@ -600,11 +600,15 @@ table students
 	column 'First Year Grade Range' =
 			
 			VAR Grade = students[First Year Average Grade]
+			VAR Enrolled =
+			    students[Curricular units 1st sem (enrolled)] +
+			    students[Curricular units 2nd sem (enrolled)]
 			
 			RETURN
 			    SWITCH(
 			        TRUE(),
-			        ISBLANK(Grade), BLANK(),
+			        Enrolled = 0, "No Enrollment",
+			        ISBLANK(Grade), "No Grade Available",
 			        Grade < 5, "0 - <5",
 			        Grade < 10, "5 - <10",
 			        Grade < 15, "10 - <15",
@@ -612,6 +616,9 @@ table students
 			    )
 		lineageTag: fda30a4e-c096-49b8-9028-c964c42dcd50
 		summarizeBy: none
+		sortByColumn: 'First Year Grade Range Sort'
+
+		changedProperty = SortByColumn
 
 		annotation SummarizationSetBy = Automatic
 
@@ -623,7 +630,8 @@ table students
 			RETURN
 			    SWITCH(
 			        TRUE(),
-			        Enrolled = 0 || ISBLANK(Grade), BLANK(),
+			        Enrolled = 0, "No Enrollment",
+			        ISBLANK(Grade), "No Grade Available",
 			        Grade < 5, "0 - <5",
 			        Grade < 10, "5 - <10",
 			        Grade < 15, "10 - <15",
@@ -631,6 +639,9 @@ table students
 			    )
 		lineageTag: 1da1d137-7341-4bb7-9be2-8770445ae03a
 		summarizeBy: none
+		sortByColumn: 'Semester 1 Grade Range Sort'
+
+		changedProperty = SortByColumn
 
 		annotation SummarizationSetBy = Automatic
 
@@ -642,7 +653,8 @@ table students
 			RETURN
 			    SWITCH(
 			        TRUE(),
-			        Enrolled = 0 || ISBLANK(Grade), BLANK(),
+			        Enrolled = 0, "No Enrollment",
+			        ISBLANK(Grade), "No Grade Available",
 			        Grade < 5, "0 - <5",
 			        Grade < 10, "5 - <10",
 			        Grade < 15, "10 - <15",
@@ -650,19 +662,27 @@ table students
 			    )
 		lineageTag: cd50cb03-209e-4c2a-b99a-ccb6966ee147
 		summarizeBy: none
+		sortByColumn: 'Semester 2 Grade Range Sort'
+
+		changedProperty = SortByColumn
 
 		annotation SummarizationSetBy = Automatic
 
 	column 'Semester 1 Grade Range Sort' =
 			
-			SWITCH(
-			    students[Semester 1 Grade Range],
-			    "0 - <5", 1,
-			    "5 - <10", 2,
-			    "10 - <15", 3,
-			    "15 - 20", 4,
-			    BLANK()
-			)
+			VAR Grade = students[Curricular units 1st sem (grade)]
+			VAR Enrolled = students[Curricular units 1st sem (enrolled)]
+			
+			RETURN
+			    SWITCH(
+			        TRUE(),
+			        Enrolled = 0, 1,
+			        ISBLANK(Grade), 2,
+			        Grade < 5, 3,
+			        Grade < 10, 4,
+			        Grade < 15, 5,
+			        6
+			    )
 		formatString: 0
 		lineageTag: 5d8aec79-da89-4c06-bc05-f53d7fa04e77
 		summarizeBy: sum
@@ -671,14 +691,19 @@ table students
 
 	column 'Semester 2 Grade Range Sort' =
 			
-			SWITCH(
-			    students[Semester 2 Grade Range],
-			    "0 - <5", 1,
-			    "5 - <10", 2,
-			    "10 - <15", 3,
-			    "15 - 20", 4,
-			    BLANK()
-			)
+			VAR Grade = students[Curricular units 2nd sem (grade)]
+			VAR Enrolled = students[Curricular units 2nd sem (enrolled)]
+			
+			RETURN
+			    SWITCH(
+			        TRUE(),
+			        Enrolled = 0, 1,
+			        ISBLANK(Grade), 2,
+			        Grade < 5, 3,
+			        Grade < 10, 4,
+			        Grade < 15, 5,
+			        6
+			    )
 		formatString: 0
 		lineageTag: fda5b9db-95bd-42a5-bc92-0770d203b6f1
 		summarizeBy: sum
@@ -687,14 +712,21 @@ table students
 
 	column 'First Year Grade Range Sort' =
 			
-			SWITCH(
-			    students[First Year Grade Range],
-			    "0 - <5", 1,
-			    "5 - <10", 2,
-			    "10 - <15", 3,
-			    "15 - 20", 4,
-			    BLANK()
-			)
+			VAR Grade = students[First Year Average Grade]
+			VAR Enrolled =
+			    students[Curricular units 1st sem (enrolled)] +
+			    students[Curricular units 2nd sem (enrolled)]
+			
+			RETURN
+			    SWITCH(
+			        TRUE(),
+			        Enrolled = 0, 1,
+			        ISBLANK(Grade), 2,
+			        Grade < 5, 3,
+			        Grade < 10, 4,
+			        Grade < 15, 5,
+			        6
+			    )
 		formatString: 0
 		lineageTag: 4681b195-df3f-4f80-84b9-aeef68e0067c
 		summarizeBy: sum

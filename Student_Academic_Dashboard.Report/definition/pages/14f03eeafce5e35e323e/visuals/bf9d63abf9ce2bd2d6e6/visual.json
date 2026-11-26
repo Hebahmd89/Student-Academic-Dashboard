@@ -268,8 +268,13 @@
             },
             "text": {
               "expr": {
-                "Literal": {
-                  "Value": "'Detection Results for 284 Actual Dropout Cases'"
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "student_predictions"
+                    }
+                  },
+                  "Property": "Dropout Detection Subtitle"
                 }
               }
             }
