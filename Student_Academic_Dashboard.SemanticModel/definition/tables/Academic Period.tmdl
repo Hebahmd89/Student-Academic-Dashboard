@@ -1,0 +1,49 @@
+table 'Academic Period'
+	lineageTag: 15379eb0-a9e0-4a41-aef0-8bab909842a5
+
+	column 'Academic Period'
+		lineageTag: 1f984909-64c6-433d-aaf2-f67952f66893
+		summarizeBy: none
+		sourceColumn: [Value1]
+		sortByColumn: 'Academic Period Order'
+
+		relatedColumnDetails
+			groupByColumn: 'Academic Period Fields'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Academic Period Fields'
+		isHidden
+		lineageTag: 7e384c7a-6252-46b0-bd05-3b23da82a012
+		summarizeBy: none
+		sourceColumn: [Value2]
+		sortByColumn: 'Academic Period Order'
+
+		extendedProperty ParameterMetadata =
+				{
+				  "version": 3,
+				  "kind": 2
+				}
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Academic Period Order'
+		isHidden
+		formatString: 0
+		lineageTag: f89c7290-9b90-490f-88cc-6fd21662d055
+		summarizeBy: sum
+		sourceColumn: [Value3]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Academic Period' = calculated
+		mode: import
+		source =
+				{
+				    ("Semester 1", NAMEOF('students'[Semester 1 Grade Range]), 0),
+				    ("Semester 2", NAMEOF('students'[Semester 2 Grade Range]), 1),
+				    ("First Year", NAMEOF('students'[First Year Grade Range]), 2)
+				}
+
+	annotation PBI_Id = cd782a61a05d4d34948721b746d4b0c1
+

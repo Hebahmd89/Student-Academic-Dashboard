@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "72032bb1b7fc62b22295",
   "position": {
-    "x": 55.797879303573765,
-    "y": 1540.6414452153422,
-    "z": 23000,
-    "height": 74.397172404765016,
-    "width": 592.07749705458832,
-    "tabOrder": 18004
+    "x": 112,
+    "y": 976,
+    "z": 12000,
+    "height": 80,
+    "width": 368,
+    "tabOrder": 10000
   },
   "visual": {
     "visualType": "textbox",
@@ -19,18 +19,12 @@
               {
                 "textRuns": [
                   {
-                    "value": "Support & Follow-up Implications",
+                    "value": " Student Support Priorities",
                     "textStyle": {
                       "fontWeight": "bold",
-                      "fontSize": "24pt"
+                      "fontSize": "20pt",
+                      "color": "#143d63"
                     }
-                  }
-                ]
-              },
-              {
-                "textRuns": [
-                  {
-                    "value": ""
                   }
                 ]
               }

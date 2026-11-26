@@ -4,5 +4,24 @@
   "displayName": "Student Academic Outcomes Overview",
   "displayOption": "FitToPage",
   "height": 1080,
-  "width": 1920
+  "width": 1920,
+  "objects": {
+    "background": [
+      {
+        "properties": {
+          "color": {
+            "solid": {
+              "color": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'#F2F6FA'"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    ]
+  }
 }

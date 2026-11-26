@@ -1,0 +1,49 @@
+table 'Approval Period'
+	lineageTag: e53c8674-e6b3-49e2-bd0d-06435a9a9e5c
+
+	column 'Approval Period'
+		lineageTag: 092a816b-be91-4cfc-8913-e2793d429033
+		summarizeBy: none
+		sourceColumn: [Value1]
+		sortByColumn: 'Approval Period Order'
+
+		relatedColumnDetails
+			groupByColumn: 'Approval Period Fields'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Approval Period Fields'
+		isHidden
+		lineageTag: 7d48bcbe-0524-48c3-9fd2-29c2fb5ada27
+		summarizeBy: none
+		sourceColumn: [Value2]
+		sortByColumn: 'Approval Period Order'
+
+		extendedProperty ParameterMetadata =
+				{
+				  "version": 3,
+				  "kind": 2
+				}
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Approval Period Order'
+		isHidden
+		formatString: 0
+		lineageTag: ea22a568-79d7-43be-a06e-7053f498f5b7
+		summarizeBy: sum
+		sourceColumn: [Value3]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Approval Period' = calculated
+		mode: import
+		source =
+				{
+				    ("Semester 1", NAMEOF('students'[Semester 1 Approval Level]), 0),
+				    ("Semester 2", NAMEOF('students'[Semester 2 Approval Level]), 1),
+				    ("First Year", NAMEOF('students'[First Year Approval Level]), 2)
+				}
+
+	annotation PBI_Id = e5a16424ec1a4be1aa203194f691568e
+

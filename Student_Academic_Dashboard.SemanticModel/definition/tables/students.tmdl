@@ -94,6 +94,35 @@ table students
 		formatString: 0.00%;-0.00%;0.00%
 		lineageTag: cb9b2459-a1a8-4a17-aeff-e544c88300da
 
+	measure 'Measure 2'
+		lineageTag: 22103ad1-e8c7-4215-8f03-b15502651d56
+
+		annotation 43dbc3e8-3a1c-4b6f-9923-b49ff7d6691c = True
+
+	measure 'Measure 3'
+		lineageTag: f573b065-9b3c-4ea4-8daf-30851cb4d1de
+
+		annotation 43dbc3e8-3a1c-4b6f-9923-b49ff7d6691c = True
+
+	measure 'Measure 4'
+		lineageTag: e46be1e9-d026-4406-9404-2c46736bbcbe
+
+		annotation 43dbc3e8-3a1c-4b6f-9923-b49ff7d6691c = True
+
+	measure 'Dropout Students Count' =
+			
+			CALCULATE(
+			    COUNTROWS(students),
+			    students[Target] = "Dropout"
+			)
+		formatString: 0
+		lineageTag: 8e017caf-cb12-4629-8713-9884cd5fa35f
+
+	measure 'Measure 5'
+		lineageTag: e7fbaa7c-07dc-4022-ab15-fdd491be75fb
+
+		annotation 43dbc3e8-3a1c-4b6f-9923-b49ff7d6691c = True
+
 	column 'Marital status'
 		dataType: int64
 		formatString: 0
@@ -497,6 +526,23 @@ table students
 
 		annotation SummarizationSetBy = Automatic
 
+	column 'Age Group Sort' = ```
+			
+			SWITCH(
+			    TRUE(),
+			    students[Age at enrollment] <= 20, 1,
+			    students[Age at enrollment] <= 24, 2,
+			    students[Age at enrollment] <= 29, 3,
+			    4
+			)
+			
+			```
+		formatString: 0
+		lineageTag: 0713d737-b826-4b43-8cfc-1bc22f632fd0
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
 	column 'S2 Approval Level' =
 			
 			VAR Enrolled =
@@ -531,20 +577,403 @@ table students
 			    )
 		lineageTag: 4a015a46-4b9b-43a8-aa38-fb9e5b2e8e63
 		summarizeBy: none
-		
-	column 'Age Group Sort' = ```
+
+	column 'First Year Average Grade' =
+			
+			VAR Grade1 = students[Curricular units 1st sem (grade)]
+			VAR Grade2 = students[Curricular units 2nd sem (grade)]
+			VAR Enrolled1 = students[Curricular units 1st sem (enrolled)]
+			VAR Enrolled2 = students[Curricular units 2nd sem (enrolled)]
+			
+			RETURN
+			    DIVIDE(
+			        (Grade1 * Enrolled1) + (Grade2 * Enrolled2),
+			        Enrolled1 + Enrolled2,
+			        BLANK()
+			    )
+		formatString: 0.00
+		lineageTag: 25715683-b0bc-49c8-9753-80f9c02cf75b
+		summarizeBy: none
+
+		annotation SummarizationSetBy = User
+
+	column 'First Year Grade Range' =
+			
+			VAR Grade = students[First Year Average Grade]
+			
+			RETURN
+			    SWITCH(
+			        TRUE(),
+			        ISBLANK(Grade), BLANK(),
+			        Grade < 5, "0 - <5",
+			        Grade < 10, "5 - <10",
+			        Grade < 15, "10 - <15",
+			        "15 - 20"
+			    )
+		lineageTag: fda30a4e-c096-49b8-9028-c964c42dcd50
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Semester 1 Grade Range' =
+			
+			VAR Grade = students[Curricular units 1st sem (grade)]
+			VAR Enrolled = students[Curricular units 1st sem (enrolled)]
+			
+			RETURN
+			    SWITCH(
+			        TRUE(),
+			        Enrolled = 0 || ISBLANK(Grade), BLANK(),
+			        Grade < 5, "0 - <5",
+			        Grade < 10, "5 - <10",
+			        Grade < 15, "10 - <15",
+			        "15 - 20"
+			    )
+		lineageTag: 1da1d137-7341-4bb7-9be2-8770445ae03a
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Semester 2 Grade Range' =
+			
+			VAR Grade = students[Curricular units 2nd sem (grade)]
+			VAR Enrolled = students[Curricular units 2nd sem (enrolled)]
+			
+			RETURN
+			    SWITCH(
+			        TRUE(),
+			        Enrolled = 0 || ISBLANK(Grade), BLANK(),
+			        Grade < 5, "0 - <5",
+			        Grade < 10, "5 - <10",
+			        Grade < 15, "10 - <15",
+			        "15 - 20"
+			    )
+		lineageTag: cd50cb03-209e-4c2a-b99a-ccb6966ee147
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Semester 1 Grade Range Sort' =
 			
 			SWITCH(
+			    students[Semester 1 Grade Range],
+			    "0 - <5", 1,
+			    "5 - <10", 2,
+			    "10 - <15", 3,
+			    "15 - 20", 4,
+			    BLANK()
+			)
+		formatString: 0
+		lineageTag: 5d8aec79-da89-4c06-bc05-f53d7fa04e77
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Semester 2 Grade Range Sort' =
+			
+			SWITCH(
+			    students[Semester 2 Grade Range],
+			    "0 - <5", 1,
+			    "5 - <10", 2,
+			    "10 - <15", 3,
+			    "15 - 20", 4,
+			    BLANK()
+			)
+		formatString: 0
+		lineageTag: fda5b9db-95bd-42a5-bc92-0770d203b6f1
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'First Year Grade Range Sort' =
+			
+			SWITCH(
+			    students[First Year Grade Range],
+			    "0 - <5", 1,
+			    "5 - <10", 2,
+			    "10 - <15", 3,
+			    "15 - 20", 4,
+			    BLANK()
+			)
+		formatString: 0
+		lineageTag: 4681b195-df3f-4f80-84b9-aeef68e0067c
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Admission Grade Range' =
+			
+			VAR Grade = students[Admission grade]
+			
+			RETURN
+			    SWITCH(
+			        TRUE(),
+			        ISBLANK(Grade), BLANK(),
+			        Grade < 100, "Below 100",
+			        Grade < 120, "100 - <120",
+			        Grade < 140, "120 - <140",
+			        Grade < 160, "140 - <160",
+			        "160 - 200"
+			    )
+		lineageTag: 70ba910a-8ff0-482d-951e-1e00192ce43b
+		summarizeBy: none
+		sortByColumn: 'Admission Grade Range Sort'
+
+		changedProperty = SortByColumn
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Admission Grade Range Sort' =
+			
+			VAR Grade = students[Admission grade]
+			
+			RETURN
+			    SWITCH(
+			        TRUE(),
+			        ISBLANK(Grade), BLANK(),
+			        Grade < 100, 1,
+			        Grade < 120, 2,
+			        Grade < 140, 3,
+			        Grade < 160, 4,
+			        5
+			    )
+		formatString: 0
+		lineageTag: c1bf8e33-a0b0-4bb3-9a1f-aa9cc7148e6a
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Attendance Schedule' =
+			
+			SWITCH(
+			    students[Daytime/evening attendance],
+			    1, "Daytime",
+			    0, "Evening",
+			    BLANK()
+			)
+		lineageTag: 5c6d118f-362e-4644-b12e-5ce496cc9337
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'First Year Approval Rate' =
+			
+			DIVIDE(
+			    students[Curricular units 1st sem (approved)] +
+			    students[Curricular units 2nd sem (approved)],
+			    students[Curricular units 1st sem (enrolled)] +
+			    students[Curricular units 2nd sem (enrolled)],
+			    BLANK()
+			)
+		formatString: 0.0
+		lineageTag: 248229a1-fac5-4607-87fd-8a9c3b0b7c96
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'First Year Approval Level' =
+			
+			VAR Rate = students[First Year Approval Rate]
+			RETURN
+			SWITCH(
 			    TRUE(),
-			    students[Age at enrollment] <= 20, 1,
-			    students[Age at enrollment] <= 24, 2,
-			    students[Age at enrollment] <= 29, 3,
+			    ISBLANK(Rate), "No Enrollment",
+			    Rate = 0, "None Passed",
+			    Rate < 0.5, "Less Than Half Passed",
+			    Rate < 1, "Half or More Passed",
+			    "All Passed"
+			)
+		lineageTag: 7d66e1e0-9d73-4223-95ee-c1f87872ddae
+		summarizeBy: none
+		sortByColumn: 'First Year Approval Level Sort'
+
+		changedProperty = SortByColumn
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'First Year Approval Level Sort' =
+			
+			VAR Rate = students[First Year Approval Rate]
+			RETURN
+			SWITCH(
+			    TRUE(),
+			    ISBLANK(Rate), 1,
+			    Rate = 0, 2,
+			    Rate < 0.5, 3,
+			    Rate < 1, 4,
+			    5
+			)
+		formatString: 0
+		lineageTag: efa4ef03-636a-469d-b746-c716810cd804
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Semester 1 Approval Level' =
+			
+			VAR Rate = students[1st Semester Approval Rate]
+			RETURN
+			SWITCH(
+			    TRUE(),
+			    ISBLANK(Rate), "No Enrollment",
+			    Rate = 0, "None Passed",
+			    Rate < 0.5, "Less Than Half Passed",
+			    Rate < 1, "Half or More Passed",
+			    "All Passed"
+			)
+		lineageTag: 6b443f8d-c63e-4f59-8918-5b58ad1932bb
+		summarizeBy: none
+		sortByColumn: 'Semester 1 Approval Level Sort'
+
+		changedProperty = SortByColumn
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Semester 1 Approval Level Sort' =
+			
+			VAR Rate = students[1st Semester Approval Rate]
+			RETURN
+			SWITCH(
+			    TRUE(),
+			    ISBLANK(Rate), 1,
+			    Rate = 0, 2,
+			    Rate < 0.5, 3,
+			    Rate < 1, 4,
+			    5
+			)
+		formatString: 0
+		lineageTag: 6be13a60-1d6b-4cbd-a8d1-83f3df6839b4
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Semester 2 Approval Level' =
+			
+			VAR Rate = students[2nd Semester Approval Rate]
+			RETURN
+			SWITCH(
+			    TRUE(),
+			    ISBLANK(Rate), "No Enrollment",
+			    Rate = 0, "None Passed",
+			    Rate < 0.5, "Less Than Half Passed",
+			    Rate < 1, "Half or More Passed",
+			    "All Passed"
+			)
+		lineageTag: 2835332b-edfc-43e8-83c8-8d764bb6aa1f
+		summarizeBy: none
+		sortByColumn: 'Semester 2 Approval Level Sort'
+
+		changedProperty = SortByColumn
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Semester 2 Approval Level Sort' =
+			
+			VAR Rate = students[2nd Semester Approval Rate]
+			RETURN
+			SWITCH(
+			    TRUE(),
+			    ISBLANK(Rate), 1,
+			    Rate = 0, 2,
+			    Rate < 0.5, 3,
+			    Rate < 1, 4,
+			    5
+			)
+		formatString: 0
+		lineageTag: 9559963f-07cb-4690-a596-74674e4b8993
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Academic Performance Change' =
+			
+			VAR S1 = students[1st Semester Approval Rate]
+			VAR S2 = students[2nd Semester Approval Rate]
+			RETURN
+			SWITCH(
+			    TRUE(),
+			    ISBLANK(S1) || ISBLANK(S2), BLANK(),
+			    S2 < S1, "Declined",
+			    S2 > S1, "Improved",
+			    "Stable"
+			)
+		lineageTag: 2dc364e6-f43b-4ff5-bd99-d2f026e56916
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Semester 1 Enrollment Level' =
+			
+			VAR Enrolled = students[Curricular units 1st sem (enrolled)]
+			RETURN
+			SWITCH(
+			    TRUE(),
+			    ISBLANK(Enrolled), BLANK(),
+			    Enrolled = 0, "No Enrollment",
+			    Enrolled <= 3, "1-3 Courses",
+			    Enrolled <= 7, "4-7 Courses",
+			    "8+ Courses"
+			)
+		lineageTag: 03fc2ed6-bae1-4f72-b180-397bd4137163
+		summarizeBy: none
+		sortByColumn: 'Semester 1 Enrollment Level Sort'
+
+		changedProperty = SortByColumn
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Semester 1 Enrollment Level Sort' =
+			
+			VAR Enrolled = students[Curricular units 1st sem (enrolled)]
+			RETURN
+			SWITCH(
+			    TRUE(),
+			    ISBLANK(Enrolled), BLANK(),
+			    Enrolled = 0, 1,
+			    Enrolled <= 3, 2,
+			    Enrolled <= 7, 3,
 			    4
 			)
-			
-			```
 		formatString: 0
-		lineageTag: 0713d737-b826-4b43-8cfc-1bc22f632fd0
+		lineageTag: df09d341-2e40-4a6b-91ef-4150d1f65fc5
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Semester 2 Enrollment Level' =
+			
+			VAR Enrolled = students[Curricular units 2nd sem (enrolled)]
+			RETURN
+			SWITCH(
+			    TRUE(),
+			    ISBLANK(Enrolled), BLANK(),
+			    Enrolled = 0, "No Enrollment",
+			    Enrolled <= 3, "1-3 Courses",
+			    Enrolled <= 7, "4-7 Courses",
+			    "8+ Courses"
+			)
+		lineageTag: 7d65cb16-5f76-45eb-9acd-76531d5c6ef5
+		summarizeBy: none
+		sortByColumn: 'Semester 2 Enrollment Level Sort'
+
+		changedProperty = SortByColumn
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Semester 2 Enrollment Level Sort' =
+			
+			VAR Enrolled = students[Curricular units 2nd sem (enrolled)]
+			RETURN
+			SWITCH(
+			    TRUE(),
+			    ISBLANK(Enrolled), BLANK(),
+			    Enrolled = 0, 1,
+			    Enrolled <= 3, 2,
+			    Enrolled <= 7, 3,
+			    4
+			)
+		formatString: 0
+		lineageTag: d488c5ff-d14c-4c1b-a81f-4a1f196ef53a
 		summarizeBy: sum
 
 		annotation SummarizationSetBy = Automatic
@@ -604,11 +1033,13 @@ table students
 				else "Unknown"),
 				    #"Changed Type6" = Table.TransformColumnTypes(#"Added Custom5",{{"Tuition Status", type text}}),
 				    #"Added Index" = Table.AddIndexColumn(#"Changed Type6", "Index", 1, 1, Int64.Type),
-				    #"Renamed Columns" = Table.RenameColumns(#"Added Index",{{"Index", "Student ID"}})
+				    #"Renamed Columns" = Table.RenameColumns(#"Added Index",{{"Index", "Student ID"}}),
+				    #"Replaced Value" = Table.ReplaceValue(#"Renamed Columns","Not up to date","Outstanding Tuition Fees",Replacer.ReplaceText,{"Tuition Status"}),
+				    #"Replaced Value1" = Table.ReplaceValue(#"Replaced Value","Up to date","Tuition Fees Up to Date",Replacer.ReplaceValue,{"Tuition Status"})
 				in
-				    #"Renamed Columns"
+				    #"Replaced Value1"
 
 	annotation PBI_NavigationStepName = Navigation
 
-	annotation PBI_ResultType = Exception
+	annotation PBI_ResultType = Table
 

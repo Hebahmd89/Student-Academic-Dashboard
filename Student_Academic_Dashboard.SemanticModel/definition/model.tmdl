@@ -16,6 +16,9 @@ annotation PBI_QueryOrder = ["students","student_predictions","DataFolderPath","
 ref table students
 ref table student_predictions
 ref table Model_Feature_Importance
+ref table 'Academic Period'
+ref table 'Approval Period'
+ref table 'Enrollment Period'
 
 ref cultureInfo en-US
 

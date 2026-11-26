@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "e882fcc7eddd5baa88be",
   "position": {
     "x": 48,
     "y": 568,
-    "z": 17000,
+    "z": 16000,
     "height": 64,
     "width": 192,
-    "tabOrder": 16000
+    "tabOrder": 15000
   },
   "visual": {
     "visualType": "slicer",
@@ -54,7 +54,25 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'outcome'"
+                  "Value": "'Outcome'"
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#143D63'"
+                    }
+                  }
                 }
               }
             }
@@ -64,6 +82,40 @@
       "general": [
         {
           "properties": {}
+        }
+      ],
+      "dropdown": [
+        {
+          "properties": {
+            "borderColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#B5CADB'"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "items": [
+        {
+          "properties": {
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#143D63'"
+                    }
+                  }
+                }
+              }
+            }
+          }
         }
       ]
     },

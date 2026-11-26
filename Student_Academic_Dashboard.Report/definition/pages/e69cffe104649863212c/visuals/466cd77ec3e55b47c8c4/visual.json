@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "466cd77ec3e55b47c8c4",
   "position": {
     "x": 288,
     "y": 0,
-    "z": 13000,
+    "z": 12000,
     "height": 144,
     "width": 1248,
-    "tabOrder": 11000
+    "tabOrder": 10000
   },
   "visual": {
     "visualType": "textbox",
@@ -38,11 +38,18 @@
               {
                 "textRuns": [
                   {
-                    "value": "Explore academic outcomes and differences across student groups to support planning and prioritization",
+                    "value": "Identify student groups and academic programs with higher historical dropout rates to guide academic support priorities",
                     "textStyle": {
-                      "fontSize": "18pt",
-                      "color": "#d5e7f5"
+                      "fontSize": "16pt",
+                      "color": "#ffffff"
                     }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
                   }
                 ]
               }

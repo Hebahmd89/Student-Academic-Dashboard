@@ -2,8 +2,8 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
   "name": "14f03eeafce5e35e323e",
   "displayName": "Dropout Patterns & Student Support",
-  "displayOption": "FitToPage",
-  "height": 1850,
+  "displayOption": "ActualSize",
+  "height": 1080,
   "width": 1920,
   "objects": {
     "background": [

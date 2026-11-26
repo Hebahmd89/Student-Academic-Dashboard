@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "0c1456b5b7d0622e46c6",
   "position": {
-    "x": 653.57245712789631,
-    "y": 621.98717109569316,
-    "z": 11000,
-    "height": 454.34219138630709,
-    "width": 583.11297290221239,
-    "tabOrder": 10000
+    "x": 944,
+    "y": 383.99999999999994,
+    "z": 8000,
+    "height": 288,
+    "width": 544,
+    "tabOrder": 6000
   },
   "visual": {
     "visualType": "clusteredColumnChart",
@@ -23,12 +23,44 @@
                       "Entity": "students"
                     }
                   },
-                  "Property": "Target"
+                  "Property": "Academic Performance Change"
                 }
               },
-              "queryRef": "students.Target",
-              "nativeQueryRef": "Target",
+              "queryRef": "students.Academic Performance Change",
+              "nativeQueryRef": "Academic Performance Change",
               "active": true
+            }
+          ]
+        },
+        "Tooltips": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "student_predictions"
+                    }
+                  },
+                  "Property": "Total Students Count"
+                }
+              },
+              "queryRef": "student_predictions.Total Students Count",
+              "nativeQueryRef": "Total Students Count"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "students"
+                    }
+                  },
+                  "Property": "Dropout Students Count"
+                }
+              },
+              "queryRef": "students.Dropout Students Count",
+              "nativeQueryRef": "Dropout Students Count"
             }
           ]
         },
@@ -36,43 +68,17 @@
           "projections": [
             {
               "field": {
-                "Aggregation": {
+                "Measure": {
                   "Expression": {
-                    "Column": {
-                      "Expression": {
-                        "SourceRef": {
-                          "Entity": "students"
-                        }
-                      },
-                      "Property": "Curricular units 1st sem (approved)"
+                    "SourceRef": {
+                      "Entity": "student_predictions"
                     }
                   },
-                  "Function": 1
+                  "Property": "Dropout Rate"
                 }
               },
-              "queryRef": "Sum(students.Curricular units 1st sem (approved))",
-              "nativeQueryRef": "Semester 1",
-              "displayName": "Semester 1"
-            },
-            {
-              "field": {
-                "Aggregation": {
-                  "Expression": {
-                    "Column": {
-                      "Expression": {
-                        "SourceRef": {
-                          "Entity": "students"
-                        }
-                      },
-                      "Property": "Curricular units 2nd sem (approved)"
-                    }
-                  },
-                  "Function": 1
-                }
-              },
-              "queryRef": "Sum(students.Curricular units 2nd sem (approved))",
-              "nativeQueryRef": "Semester 2",
-              "displayName": "Semester 2"
+              "queryRef": "student_predictions.Dropout Rate",
+              "nativeQueryRef": "Dropout Rate"
             }
           ]
         }
@@ -81,18 +87,13 @@
         "sort": [
           {
             "field": {
-              "Aggregation": {
+              "Measure": {
                 "Expression": {
-                  "Column": {
-                    "Expression": {
-                      "SourceRef": {
-                        "Entity": "students"
-                      }
-                    },
-                    "Property": "Curricular units 1st sem (approved)"
+                  "SourceRef": {
+                    "Entity": "student_predictions"
                   }
                 },
-                "Function": 1
+                "Property": "Dropout Rate"
               }
             },
             "direction": "Descending"
@@ -101,6 +102,107 @@
         "isDefaultSort": true
       }
     },
+    "objects": {
+      "labels": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "labelPosition": {
+              "expr": {
+                "Literal": {
+                  "Value": "'OutsideEnd'"
+                }
+              }
+            },
+            "labelDisplayUnits": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            },
+            "labelPrecision": {
+              "expr": {
+                "Literal": {
+                  "Value": "1L"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "11D"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#143D63'"
+                    }
+                  }
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "valueAxis": [
+        {
+          "properties": {
+            "start": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "end": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "categoryAxis": [
+        {
+          "properties": {
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "innerPadding": {
+              "expr": {
+                "Literal": {
+                  "Value": "13L"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
     "visualContainerObjects": {
       "title": [
         {
@@ -108,7 +210,39 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Average Approved Courses Across Semesters by Student Outcome'"
+                  "Value": "'Dropout Rate by Course Approval Rate Change'"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'center'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "17D"
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#102D55'"
+                    }
+                  }
                 }
               }
             }
@@ -127,8 +261,103 @@
             }
           }
         }
+      ],
+      "border": [
+        {
+          "properties": {
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "10D"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#DCE3EA'"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
       ]
     },
     "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "3c3445869d25695998a7",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "students"
+              }
+            },
+            "Property": "Academic Performance Change"
+          }
+        },
+        "type": "Categorical",
+        "filter": {
+          "Version": 2,
+          "From": [
+            {
+              "Name": "s",
+              "Entity": "students",
+              "Type": 0
+            }
+          ],
+          "Where": [
+            {
+              "Condition": {
+                "In": {
+                  "Expressions": [
+                    {
+                      "Column": {
+                        "Expression": {
+                          "SourceRef": {
+                            "Source": "s"
+                          }
+                        },
+                        "Property": "Academic Performance Change"
+                      }
+                    }
+                  ],
+                  "Values": [
+                    [
+                      {
+                        "Literal": {
+                          "Value": "'Declined'"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "Literal": {
+                          "Value": "'Improved'"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "Literal": {
+                          "Value": "'Stable'"
+                        }
+                      }
+                    ]
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      }
+    ]
   }
 }

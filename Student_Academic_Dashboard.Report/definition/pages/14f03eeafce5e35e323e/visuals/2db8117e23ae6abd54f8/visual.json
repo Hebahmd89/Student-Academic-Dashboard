@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "2db8117e23ae6abd54f8",
   "position": {
-    "x": 464.06074093467731,
-    "y": 233.24518916088493,
+    "x": 1504,
+    "y": 383.99999999999994,
     "z": 4000,
-    "height": 313.42322293493913,
-    "width": 517.51276345071346,
-    "tabOrder": 2000
+    "height": 288,
+    "width": 383.99999999999994,
+    "tabOrder": 1000
   },
   "visual": {
     "visualType": "clusteredBarChart",
@@ -29,6 +29,38 @@
               "queryRef": "students.Tuition Status",
               "nativeQueryRef": "Tuition Status",
               "active": true
+            }
+          ]
+        },
+        "Tooltips": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "student_predictions"
+                    }
+                  },
+                  "Property": "Total Students Count"
+                }
+              },
+              "queryRef": "student_predictions.Total Students Count",
+              "nativeQueryRef": "Total Students Count"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "students"
+                    }
+                  },
+                  "Property": "Dropout Students Count"
+                }
+              },
+              "queryRef": "students.Dropout Students Count",
+              "nativeQueryRef": "Dropout Students Count"
             }
           ]
         },
@@ -205,6 +237,58 @@
                   "Value": "true"
                 }
               }
+            },
+            "labelPrecision": {
+              "expr": {
+                "Literal": {
+                  "Value": "1L"
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#143D63'"
+                    }
+                  }
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "11D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "categoryAxis": [
+        {
+          "properties": {
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "innerPadding": {
+              "expr": {
+                "Literal": {
+                  "Value": "24L"
+                }
+              }
             }
           }
         }
@@ -218,6 +302,31 @@
               "expr": {
                 "Literal": {
                   "Value": "'Dropout Rate by Tuition Status (%)'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "17D"
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#102D55'"
+                    }
+                  }
                 }
               }
             }
@@ -248,6 +357,13 @@
                       "Value": "'#DCE5EE'"
                     }
                   }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "10D"
                 }
               }
             }

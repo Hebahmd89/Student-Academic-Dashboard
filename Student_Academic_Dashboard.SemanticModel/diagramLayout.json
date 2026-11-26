@@ -4,7 +4,7 @@
     {
       "ordinal": 0,
       "scrollPosition": {
-        "x": 31.200000762939453,
+        "x": 154.39999389648438,
         "y": 0
       },
       "nodes": [
@@ -19,7 +19,7 @@
             "height": 300,
             "width": 234
           },
-          "zIndex": 0
+          "zIndex": 4
         },
         {
           "location": {
@@ -30,6 +30,58 @@
           "nodeLineageTag": "fdb05c6c-479a-4a20-85b9-e5330e28cad6",
           "size": {
             "height": 176,
+            "width": 234
+          },
+          "zIndex": 1
+        },
+        {
+          "location": {
+            "x": 924,
+            "y": 88.5
+          },
+          "nodeIndex": "Model_Feature_Importance",
+          "nodeLineageTag": "76ff84c2-f2cc-477b-abf5-c4694e1a39af",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 2
+        },
+        {
+          "location": {
+            "x": 840,
+            "y": 266.5
+          },
+          "nodeIndex": "Academic Period",
+          "nodeLineageTag": "15379eb0-a9e0-4a41-aef0-8bab909842a5",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 3
+        },
+        {
+          "location": {
+            "x": 1012,
+            "y": 133.25
+          },
+          "nodeIndex": "Approval Period",
+          "nodeLineageTag": "e53c8674-e6b3-49e2-bd0d-06435a9a9e5c",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1100,
+            "y": 133.25
+          },
+          "nodeIndex": "Enrollment Period",
+          "nodeLineageTag": "f0246d47-1317-45d3-ade2-0d1a05c1f50e",
+          "size": {
+            "height": 152,
             "width": 234
           },
           "zIndex": 0

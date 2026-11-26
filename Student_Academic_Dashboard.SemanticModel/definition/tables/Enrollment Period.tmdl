@@ -1,0 +1,48 @@
+table 'Enrollment Period'
+	lineageTag: f0246d47-1317-45d3-ade2-0d1a05c1f50e
+
+	column 'Enrollment Period'
+		lineageTag: fd38480d-a67d-4f3a-bb74-7acc04664e82
+		summarizeBy: none
+		sourceColumn: [Value1]
+		sortByColumn: 'Enrollment Period Order'
+
+		relatedColumnDetails
+			groupByColumn: 'Enrollment Period Fields'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Enrollment Period Fields'
+		isHidden
+		lineageTag: 09fb8bb5-26fd-4f32-9b15-c0bfa1abdf62
+		summarizeBy: none
+		sourceColumn: [Value2]
+		sortByColumn: 'Enrollment Period Order'
+
+		extendedProperty ParameterMetadata =
+				{
+				  "version": 3,
+				  "kind": 2
+				}
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Enrollment Period Order'
+		isHidden
+		formatString: 0
+		lineageTag: 2105c121-f0f4-447b-90c2-c3faedea6ef8
+		summarizeBy: sum
+		sourceColumn: [Value3]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Enrollment Period' = calculated
+		mode: import
+		source =
+				{
+				    ("Semester 1", NAMEOF('students'[Semester 1 Enrollment Level]), 0),
+				    ("Semester 2", NAMEOF('students'[Semester 2 Enrollment Level]), 1)
+				}
+
+	annotation PBI_Id = 4ecac0eb8ac24f7aad6c2b5c4de6adce
+

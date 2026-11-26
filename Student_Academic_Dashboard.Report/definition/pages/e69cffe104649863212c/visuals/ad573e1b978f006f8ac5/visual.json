@@ -1,16 +1,16 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "ad573e1b978f006f8ac5",
   "position": {
     "x": 272,
-    "y": 592,
-    "z": 10000,
-    "height": 448.00000000000006,
-    "width": 576,
-    "tabOrder": 8000
+    "y": 784,
+    "z": 9000,
+    "height": 256,
+    "width": 528,
+    "tabOrder": 7000
   },
   "visual": {
-    "visualType": "clusteredColumnChart",
+    "visualType": "clusteredBarChart",
     "query": {
       "queryState": {
         "Category": {
@@ -23,12 +23,44 @@
                       "Entity": "students"
                     }
                   },
-                  "Property": "Target"
+                  "Property": "Attendance Schedule"
                 }
               },
-              "queryRef": "students.Target",
-              "nativeQueryRef": "Target",
+              "queryRef": "students.Attendance Schedule",
+              "nativeQueryRef": "Attendance Schedule",
               "active": true
+            }
+          ]
+        },
+        "Tooltips": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "students"
+                    }
+                  },
+                  "Property": "Dropout Students Count"
+                }
+              },
+              "queryRef": "students.Dropout Students Count",
+              "nativeQueryRef": "Dropout Students Count"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "student_predictions"
+                    }
+                  },
+                  "Property": "Total Students Count"
+                }
+              },
+              "queryRef": "student_predictions.Total Students Count",
+              "nativeQueryRef": "Total Students Count"
             }
           ]
         },
@@ -42,11 +74,11 @@
                       "Entity": "student_predictions"
                     }
                   },
-                  "Property": "Average Approved Courses"
+                  "Property": "Dropout Rate"
                 }
               },
-              "queryRef": "student_predictions.Average Approved Courses",
-              "nativeQueryRef": "Average Approved Courses"
+              "queryRef": "student_predictions.Dropout Rate",
+              "nativeQueryRef": "Dropout Rate"
             }
           ]
         }
@@ -61,7 +93,7 @@
                     "Entity": "student_predictions"
                   }
                 },
-                "Property": "Average Approved Courses"
+                "Property": "Dropout Rate"
               }
             },
             "direction": "Descending"
@@ -223,7 +255,25 @@
             "labelPosition": {
               "expr": {
                 "Literal": {
-                  "Value": "'InsideCenter'"
+                  "Value": "'OutsideEnd'"
+                }
+              }
+            },
+            "labelPrecision": {
+              "expr": {
+                "Literal": {
+                  "Value": "1L"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#143D63'"
+                    }
+                  }
                 }
               }
             }
@@ -253,6 +303,32 @@
             ]
           }
         }
+      ],
+      "valueAxis": [
+        {
+          "properties": {
+            "end": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "categoryAxis": [
+        {
+          "properties": {
+            "innerPadding": {
+              "expr": {
+                "Literal": {
+                  "Value": "24L"
+                }
+              }
+            }
+          }
+        }
       ]
     },
     "visualContainerObjects": {
@@ -262,7 +338,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Average Approved Courses by Outcome'"
+                  "Value": "'Dropout Rate by Attendance Schedule'"
                 }
               }
             },
@@ -315,6 +391,30 @@
               "expr": {
                 "Literal": {
                   "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "10D"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#DCE3EA'"
+                    }
+                  }
                 }
               }
             }
